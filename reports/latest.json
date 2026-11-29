@@ -1,5 +1,5 @@
 {
-  "run_at": "2026-11-28T17:37:58.167343+00:00",
+  "run_at": "2026-11-29T03:47:11.010055+00:00",
   "summary": {
     "source_count": 73,
     "success_count": 67,
@@ -222,7 +222,7 @@
       "source_name": "Deutsche Welle World",
       "country_code": "DE",
       "success": true,
-      "item_count": 12,
+      "item_count": 11,
       "matched_count": 0,
       "error": ""
     },
@@ -240,7 +240,7 @@
       "source_name": "tagesschau Wirtschaft",
       "country_code": "DE",
       "success": true,
-      "item_count": 30,
+      "item_count": 31,
       "matched_count": 0,
       "error": ""
     },
@@ -276,7 +276,7 @@
       "source_name": "BBC World",
       "country_code": "GB",
       "success": true,
-      "item_count": 26,
+      "item_count": 22,
       "matched_count": 0,
       "error": ""
     },
@@ -564,7 +564,7 @@
       "source_name": "The Straits Times Business",
       "country_code": "SG",
       "success": true,
-      "item_count": 30,
+      "item_count": 23,
       "matched_count": 0,
       "error": ""
     },

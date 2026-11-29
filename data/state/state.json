@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run_at": "2026-11-28T17:37:58.167343+00:00",
+  "last_run_at": "2026-11-29T03:47:11.010055+00:00",
   "seen_articles": {
     "https://www.thehindubusinessline.com/companies/automakers-build-up-inventory-to-meet-festive-season-demand/article71542971.ece": {
       "title": "Automakers build up inventory to meet festive season demand",
@@ -36,28 +36,6 @@
       "first_seen_at": "2026-10-13T16:48:29.858019+00:00",
       "last_seen_at": "2026-10-16T13:50:33.432591+00:00"
     },
-    "https://asia.nikkei.com/business/automobiles/hyundai-to-invest-15.5bn-in-indian-manufacturing-r-d": {
-      "title": "Hyundai to invest $15.5bn in Indian manufacturing, R&D",
-      "link": "https://asia.nikkei.com/business/automobiles/hyundai-to-invest-15.5bn-in-indian-manufacturing-r-d",
-      "source_name": "Nikkei Asia",
-      "country_code": "JP",
-      "companies": [
-        "Hyundai Motor"
-      ],
-      "first_seen_at": "2026-10-14T01:41:38.493881+00:00",
-      "last_seen_at": "2026-10-15T01:17:56.441140+00:00"
-    },
-    "https://economictimes.indiatimes.com/industry/auto/auto-news/hyundai-motor-india-to-invest-rs-11000-crore-at-pune-plant/articleshow/134941989.cms": {
-      "title": "Hyundai Motor India to invest Rs 11,000 crore at Pune plant",
-      "link": "https://economictimes.indiatimes.com/industry/auto/auto-news/hyundai-motor-india-to-invest-rs-11000-crore-at-pune-plant/articleshow/134941989.cms",
-      "source_name": "The Economic Times Industry",
-      "country_code": "IN",
-      "companies": [
-        "Hyundai Motor"
-      ],
-      "first_seen_at": "2026-10-14T14:24:26.931445+00:00",
-      "last_seen_at": "2026-10-15T01:17:56.441140+00:00"
-    },
     "https://www.thehindubusinessline.com/companies/nexon-geochem-to-set-up-1250-crore-rare-earth-permanent-magnet-facility-in-andhra-pradesh/article71582826.ece": {
       "title": "Nexon Geochem to set up ₹1,250-crore rare-earth permanent magnet facility in Andhra Pradesh",
       "link": "https://www.thehindubusinessline.com/companies/nexon-geochem-to-set-up-1250-crore-rare-earth-permanent-magnet-facility-in-andhra-pradesh/article71582826.ece",
@@ -68,28 +46,6 @@
       ],
       "first_seen_at": "2026-10-14T14:24:26.931445+00:00",
       "last_seen_at": "2026-10-16T13:50:33.432591+00:00"
-    },
-    "https://www.cnbc.com/2026/10/15/sk-hynix-samsung-softbank-stocks-asia-tech-rout-ai-funding-worries.html": {
-      "title": "SK Hynix shares plunge 10% amid Asia tech rout as Fed rate hike fears, AI funding worries mount",
-      "link": "https://www.cnbc.com/2026/10/15/sk-hynix-samsung-softbank-stocks-asia-tech-rout-ai-funding-worries.html",
-      "source_name": "CNBC Top News",
-      "country_code": "US",
-      "companies": [
-        "SK hynix"
-      ],
-      "first_seen_at": "2026-10-15T01:17:56.441140+00:00",
-      "last_seen_at": "2026-10-15T01:17:56.441140+00:00"
-    },
-    "https://economictimes.indiatimes.com/industry/auto/auto-news/hyundai-bets-on-expansion-hopes-to-return-to-no-2-position-in-pv-sales-by-2028-29-says-ceo-jose-munoz/articleshow/134949878.cms": {
-      "title": "Hyundai bets on expansion; hopes to return to No 2 position in PV sales by 2028-29",
-      "link": "https://economictimes.indiatimes.com/industry/auto/auto-news/hyundai-bets-on-expansion-hopes-to-return-to-no-2-position-in-pv-sales-by-2028-29-says-ceo-jose-munoz/articleshow/134949878.cms",
-      "source_name": "The Economic Times Industry",
-      "country_code": "IN",
-      "companies": [
-        "Hyundai Motor"
-      ],
-      "first_seen_at": "2026-10-15T01:17:56.441140+00:00",
-      "last_seen_at": "2026-10-15T01:17:56.441140+00:00"
     },
     "https://www.thehindubusinessline.com/companies/hyundai-eyes-number-2-spot-again-with-pune-expansion-capacity-boost-and-new-models/article71583515.ece": {
       "title": "Hyundai eyes number 2 spot again with Pune expansion, capacity boost and new models",
