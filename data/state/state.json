@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run_at": "2026-11-29T03:47:11.010055+00:00",
+  "last_run_at": "2026-11-29T17:57:10.446210+00:00",
   "seen_articles": {
     "https://www.thehindubusinessline.com/companies/automakers-build-up-inventory-to-meet-festive-season-demand/article71542971.ece": {
       "title": "Automakers build up inventory to meet festive season demand",
@@ -80,17 +80,6 @@
       "first_seen_at": "2026-10-15T14:02:13.361522+00:00",
       "last_seen_at": "2026-10-18T00:44:10.598741+00:00"
     },
-    "https://economictimes.indiatimes.com/industry/auto/cars-uvs/mahindra-xuv-3xo-zng-launched-at-rs-9-99-lakh-check-features-mileage-variants/articleshow/134959384.cms": {
-      "title": "Mahindra XUV 3XO ZNG launched at Rs 9.99 lakh: Check features, mileage & variants",
-      "link": "https://economictimes.indiatimes.com/industry/auto/cars-uvs/mahindra-xuv-3xo-zng-launched-at-rs-9-99-lakh-check-features-mileage-variants/articleshow/134959384.cms",
-      "source_name": "The Economic Times Industry",
-      "country_code": "IN",
-      "companies": [
-        "Nexon"
-      ],
-      "first_seen_at": "2026-10-15T14:02:13.361522+00:00",
-      "last_seen_at": "2026-10-15T14:02:13.361522+00:00"
-    },
     "https://www.thehindubusinessline.com/companies/hyundai-plans-four-evs-by-2029-earmarks-62-billion-for-technology-and-rd-in-india/article71583660.ece": {
       "title": "Hyundai plans four EVs by 2029, earmarks $6.2 billion for technology and R&D in India",
       "link": "https://www.thehindubusinessline.com/companies/hyundai-plans-four-evs-by-2029-earmarks-62-billion-for-technology-and-rd-in-india/article71583660.ece",
@@ -112,17 +101,6 @@
       ],
       "first_seen_at": "2026-10-15T14:02:13.361522+00:00",
       "last_seen_at": "2026-10-16T13:50:33.432591+00:00"
-    },
-    "https://www.cnbc.com/2026/10/15/jio-ipo-meta-google-ambani-musk.html": {
-      "title": "Meta- and Google-backed Jio Platforms to raise up to $3.2 billion in historic IPO in India",
-      "link": "https://www.cnbc.com/2026/10/15/jio-ipo-meta-google-ambani-musk.html",
-      "source_name": "CNBC World News",
-      "country_code": "US",
-      "companies": [
-        "Hyundai Motor"
-      ],
-      "first_seen_at": "2026-10-15T14:02:13.361522+00:00",
-      "last_seen_at": "2026-10-15T14:02:13.361522+00:00"
     },
     "https://www.cnbc.com/2026/10/16/bts-concerts-hybe-katseye-cortis.html": {
       "title": "Hybe shares jump 10% as K-pop sensation BTS' tour lifts earnings hopes",
@@ -1122,6 +1100,39 @@
       ],
       "first_seen_at": "2026-11-26T05:09:26.942561+00:00",
       "last_seen_at": "2026-11-26T05:09:26.942561+00:00"
+    },
+    "https://economictimes.indiatimes.com/tech/technology/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/articleshow/136265084.cms": {
+      "title": "Samsung Electronics gears up for debut of its first humanoid robot",
+      "link": "https://economictimes.indiatimes.com/tech/technology/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/articleshow/136265084.cms",
+      "source_name": "The Economic Times Tech",
+      "country_code": "IN",
+      "companies": [
+        "Samsung Electronics"
+      ],
+      "first_seen_at": "2026-11-29T17:57:10.446210+00:00",
+      "last_seen_at": "2026-11-29T17:57:10.446210+00:00"
+    },
+    "https://www.japantimes.co.jp/business/2026/11/29/samsung-humanoid-robot-debut": {
+      "title": "Samsung Electronics gears up for debut of its first humanoid robot",
+      "link": "https://www.japantimes.co.jp/business/2026/11/29/samsung-humanoid-robot-debut",
+      "source_name": "The Japan Times",
+      "country_code": "JP",
+      "companies": [
+        "Samsung Electronics"
+      ],
+      "first_seen_at": "2026-11-29T17:57:10.446210+00:00",
+      "last_seen_at": "2026-11-29T17:57:10.446210+00:00"
+    },
+    "https://economictimes.indiatimes.com/industry/cons-products/electronics/samsung-joins-tesla-chinas-unitree-in-humanoid-robot-race-plans-january-debut-of-prototype-what-we-know/articleshow/136259000.cms": {
+      "title": "Samsung joins Tesla, China's Unitree in humanoid robot race; plans January debut of prototype: What we know",
+      "link": "https://economictimes.indiatimes.com/industry/cons-products/electronics/samsung-joins-tesla-chinas-unitree-in-humanoid-robot-race-plans-january-debut-of-prototype-what-we-know/articleshow/136259000.cms",
+      "source_name": "The Economic Times Industry",
+      "country_code": "IN",
+      "companies": [
+        "Samsung Electronics"
+      ],
+      "first_seen_at": "2026-11-29T17:57:10.446210+00:00",
+      "last_seen_at": "2026-11-29T17:57:10.446210+00:00"
     }
   }
 }

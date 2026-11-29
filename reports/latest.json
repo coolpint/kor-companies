@@ -1,14 +1,154 @@
 {
-  "run_at": "2026-11-29T03:47:11.010055+00:00",
+  "run_at": "2026-11-29T17:57:10.446210+00:00",
   "summary": {
     "source_count": 73,
     "success_count": 67,
     "failed_count": 6,
-    "matched_count": 0,
-    "new_count": 0
+    "matched_count": 3,
+    "new_count": 3
   },
-  "new_articles": [],
-  "matched_articles": [],
+  "new_articles": [
+    {
+      "article_key": "https://economictimes.indiatimes.com/tech/technology/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/articleshow/136265084.cms",
+      "canonical_link": "https://economictimes.indiatimes.com/tech/technology/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/articleshow/136265084.cms",
+      "link": "https://economictimes.indiatimes.com/tech/technology/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/articleshow/136265084.cms",
+      "title": "Samsung Electronics gears up for debut of its first humanoid robot",
+      "summary": "Samsung Electronics 관련 기사다. 기사 제목은 'Samsung Electronics gears up for debut of its first humanoid robot'이다. Samsung Electronics presented its humanoid robot prototype to its board last week and plans to unveil the model to the public in January, a person familiar with the matter said, as the maker of memory chips and smartphones seeks new growth drivers. Listen to this article in summarized format Reuters FILE PHOTO: A Samsung Electronics logo and a computer motherboard appear in this illustration taken August 25, 2025 Samsung Electronics presented its humanoid robot prototype to its board last week and plans to unveil the model to the public in January, a person familiar with the matter said, as the maker of memory chips and smartphones seeks new growth drivers The planned debut follows Samsung 's creation in July of its Robotics eXperience (RX) unit, which reports directly to co-CEO TM Roh and oversees robotics research and development, long-term strategy and commercialization The demonstration on Thursday at Samsung's robotics research hub in Seoul, attended by Roh, focused on full-body control and the robot's ability to pick up and manipulate objects using its arms and hands, the person said. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "original_title": "Samsung Electronics gears up for debut of its first humanoid robot",
+      "original_summary": "Samsung Electronics presented its humanoid robot prototype to its board last week and plans to unveil the model to the public in January, a person familiar with the matter said, as the maker of memory chips and smartphones seeks new growth drivers.",
+      "company_summary": "Samsung Electronics 관련 기사다. 기사 제목은 'Samsung Electronics gears up for debut of its first humanoid robot'이다. Samsung Electronics presented its humanoid robot prototype to its board last week and plans to unveil the model to the public in January, a person familiar with the matter said, as the maker of memory chips and smartphones seeks new growth drivers. Listen to this article in summarized format Reuters FILE PHOTO: A Samsung Electronics logo and a computer motherboard appear in this illustration taken August 25, 2025 Samsung Electronics presented its humanoid robot prototype to its board last week and plans to unveil the model to the public in January, a person familiar with the matter said, as the maker of memory chips and smartphones seeks new growth drivers The planned debut follows Samsung 's creation in July of its Robotics eXperience (RX) unit, which reports directly to co-CEO TM Roh and oversees robotics research and development, long-term strategy and commercialization The demonstration on Thursday at Samsung's robotics research hub in Seoul, attended by Roh, focused on full-body control and the robot's ability to pick up and manipulate objects using its arms and hands, the person said. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "published_at": "2026-11-29T11:02:27+00:00",
+      "source_id": "economic_times_tech",
+      "source_name": "The Economic Times Tech",
+      "country_code": "IN",
+      "country_name_ko": "인도",
+      "source_language": "en",
+      "matched_companies": [
+        "Samsung Electronics"
+      ],
+      "matched_aliases": [
+        "Samsung Electronics"
+      ],
+      "is_new": true
+    },
+    {
+      "article_key": "https://www.japantimes.co.jp/business/2026/11/29/samsung-humanoid-robot-debut",
+      "canonical_link": "https://www.japantimes.co.jp/business/2026/11/29/samsung-humanoid-robot-debut",
+      "link": "https://www.japantimes.co.jp/business/2026/11/29/samsung-humanoid-robot-debut/",
+      "title": "Samsung Electronics gears up for debut of its first humanoid robot",
+      "summary": "Samsung Electronics 관련 기사다. 기사 제목은 'Samsung Electronics gears up for debut of its first humanoid robot'이다. The South Korean firm plans to showcase the robot at the Consumer Electronics Show in Las Vegas. The demonstration on Thursday at Samsung’s robotics research hub in Seoul, attended by Roh, focused on full-body control and the robot’s ability to pick up and manipulate objects using its arms and hands, the person said Samsung is focusing on hand manipulation, a key challenge for humanoid robots that must reliably grasp, turn and reposition objects to perform factory tasks, the person said. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "original_title": "Samsung Electronics gears up for debut of its first humanoid robot",
+      "original_summary": "The South Korean firm plans to showcase the robot at the Consumer Electronics Show in Las Vegas.",
+      "company_summary": "Samsung Electronics 관련 기사다. 기사 제목은 'Samsung Electronics gears up for debut of its first humanoid robot'이다. The South Korean firm plans to showcase the robot at the Consumer Electronics Show in Las Vegas. The demonstration on Thursday at Samsung’s robotics research hub in Seoul, attended by Roh, focused on full-body control and the robot’s ability to pick up and manipulate objects using its arms and hands, the person said Samsung is focusing on hand manipulation, a key challenge for humanoid robots that must reliably grasp, turn and reposition objects to perform factory tasks, the person said. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "published_at": "2026-11-29T05:31:00+00:00",
+      "source_id": "japan_times_topstories",
+      "source_name": "The Japan Times",
+      "country_code": "JP",
+      "country_name_ko": "일본",
+      "source_language": "en",
+      "matched_companies": [
+        "Samsung Electronics"
+      ],
+      "matched_aliases": [
+        "Samsung Electronics"
+      ],
+      "is_new": true
+    },
+    {
+      "article_key": "https://economictimes.indiatimes.com/industry/cons-products/electronics/samsung-joins-tesla-chinas-unitree-in-humanoid-robot-race-plans-january-debut-of-prototype-what-we-know/articleshow/136259000.cms",
+      "canonical_link": "https://economictimes.indiatimes.com/industry/cons-products/electronics/samsung-joins-tesla-chinas-unitree-in-humanoid-robot-race-plans-january-debut-of-prototype-what-we-know/articleshow/136259000.cms",
+      "link": "https://economictimes.indiatimes.com/industry/cons-products/electronics/samsung-joins-tesla-chinas-unitree-in-humanoid-robot-race-plans-january-debut-of-prototype-what-we-know/articleshow/136259000.cms",
+      "title": "Samsung joins Tesla, China's Unitree in humanoid robot race; plans January debut of prototype: What we know",
+      "summary": "Samsung Electronics 관련 기사다. 기사 제목은 'Samsung joins Tesla, China's Unitree in humanoid robot race; plans January debut of prototype: What we know'이다. Samsung Electronics is preparing to unveil its first humanoid robot prototype at the Consumer Electronics Show (CES) in Las Vegas in January, following a demonstration to its board. The company is focusing on improving the robot's ability to control its movements and manipulate objects, a key challenge for industrial applications. Samsung aims to introduce humanoid robots into its manufacturing processes by 2030 and is also exploring their potential for household tasks and elderly care. The company is focusing on improving the robot's ability to control its movements and manipulate objects, a key challenge for industrial applications Samsung aims to introduce humanoid robots into its manufacturing processes by 2030 and is also exploring their potential for household tasks and elderly care Reuters AI, robots and new technology (Representative image) Samsung Electronics presented its humanoid robot prototype to its board last week and plans to unveil the model to the public in January, a person familiar with the matter said, as the maker of memory chips and smartphones seeks new growth drivers The planned debut follows Samsung's creation in July of its Robotics eXperience (RX) unit, which reports directly to co-CEO TM Roh and oversees robotics research and development, long-term strategy and commercialization The demonstration on Thursday at Samsung's robotics research hub in Seoul, attended by Roh, focused on full-body control and the robot's ability to pick up and manipulate objects using its arms and hands, the person said. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "original_title": "Samsung joins Tesla, China's Unitree in humanoid robot race; plans January debut of prototype: What we know",
+      "original_summary": "Samsung Electronics is preparing to unveil its first humanoid robot prototype at the Consumer Electronics Show (CES) in Las Vegas in January, following a demonstration to its board. The company is focusing on improving the robot's ability to control its movements and manipulate objects, a key challenge for industrial applications. Samsung aims to introduce humanoid robots into its manufacturing processes by 2030 and is also exploring their potential for household tasks and elderly care.",
+      "company_summary": "Samsung Electronics 관련 기사다. 기사 제목은 'Samsung joins Tesla, China's Unitree in humanoid robot race; plans January debut of prototype: What we know'이다. Samsung Electronics is preparing to unveil its first humanoid robot prototype at the Consumer Electronics Show (CES) in Las Vegas in January, following a demonstration to its board. The company is focusing on improving the robot's ability to control its movements and manipulate objects, a key challenge for industrial applications. Samsung aims to introduce humanoid robots into its manufacturing processes by 2030 and is also exploring their potential for household tasks and elderly care. The company is focusing on improving the robot's ability to control its movements and manipulate objects, a key challenge for industrial applications Samsung aims to introduce humanoid robots into its manufacturing processes by 2030 and is also exploring their potential for household tasks and elderly care Reuters AI, robots and new technology (Representative image) Samsung Electronics presented its humanoid robot prototype to its board last week and plans to unveil the model to the public in January, a person familiar with the matter said, as the maker of memory chips and smartphones seeks new growth drivers The planned debut follows Samsung's creation in July of its Robotics eXperience (RX) unit, which reports directly to co-CEO TM Roh and oversees robotics research and development, long-term strategy and commercialization The demonstration on Thursday at Samsung's robotics research hub in Seoul, attended by Roh, focused on full-body control and the robot's ability to pick up and manipulate objects using its arms and hands, the person said. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "published_at": "2026-11-29T03:36:35+00:00",
+      "source_id": "economic_times_industry",
+      "source_name": "The Economic Times Industry",
+      "country_code": "IN",
+      "country_name_ko": "인도",
+      "source_language": "en",
+      "matched_companies": [
+        "Samsung Electronics"
+      ],
+      "matched_aliases": [
+        "Samsung Electronics"
+      ],
+      "is_new": true
+    }
+  ],
+  "matched_articles": [
+    {
+      "article_key": "https://economictimes.indiatimes.com/tech/technology/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/articleshow/136265084.cms",
+      "canonical_link": "https://economictimes.indiatimes.com/tech/technology/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/articleshow/136265084.cms",
+      "link": "https://economictimes.indiatimes.com/tech/technology/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/articleshow/136265084.cms",
+      "title": "Samsung Electronics gears up for debut of its first humanoid robot",
+      "summary": "Samsung Electronics 관련 기사다. 기사 제목은 'Samsung Electronics gears up for debut of its first humanoid robot'이다. Samsung Electronics presented its humanoid robot prototype to its board last week and plans to unveil the model to the public in January, a person familiar with the matter said, as the maker of memory chips and smartphones seeks new growth drivers. Listen to this article in summarized format Reuters FILE PHOTO: A Samsung Electronics logo and a computer motherboard appear in this illustration taken August 25, 2025 Samsung Electronics presented its humanoid robot prototype to its board last week and plans to unveil the model to the public in January, a person familiar with the matter said, as the maker of memory chips and smartphones seeks new growth drivers The planned debut follows Samsung 's creation in July of its Robotics eXperience (RX) unit, which reports directly to co-CEO TM Roh and oversees robotics research and development, long-term strategy and commercialization The demonstration on Thursday at Samsung's robotics research hub in Seoul, attended by Roh, focused on full-body control and the robot's ability to pick up and manipulate objects using its arms and hands, the person said. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "original_title": "Samsung Electronics gears up for debut of its first humanoid robot",
+      "original_summary": "Samsung Electronics presented its humanoid robot prototype to its board last week and plans to unveil the model to the public in January, a person familiar with the matter said, as the maker of memory chips and smartphones seeks new growth drivers.",
+      "company_summary": "Samsung Electronics 관련 기사다. 기사 제목은 'Samsung Electronics gears up for debut of its first humanoid robot'이다. Samsung Electronics presented its humanoid robot prototype to its board last week and plans to unveil the model to the public in January, a person familiar with the matter said, as the maker of memory chips and smartphones seeks new growth drivers. Listen to this article in summarized format Reuters FILE PHOTO: A Samsung Electronics logo and a computer motherboard appear in this illustration taken August 25, 2025 Samsung Electronics presented its humanoid robot prototype to its board last week and plans to unveil the model to the public in January, a person familiar with the matter said, as the maker of memory chips and smartphones seeks new growth drivers The planned debut follows Samsung 's creation in July of its Robotics eXperience (RX) unit, which reports directly to co-CEO TM Roh and oversees robotics research and development, long-term strategy and commercialization The demonstration on Thursday at Samsung's robotics research hub in Seoul, attended by Roh, focused on full-body control and the robot's ability to pick up and manipulate objects using its arms and hands, the person said. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "published_at": "2026-11-29T11:02:27+00:00",
+      "source_id": "economic_times_tech",
+      "source_name": "The Economic Times Tech",
+      "country_code": "IN",
+      "country_name_ko": "인도",
+      "source_language": "en",
+      "matched_companies": [
+        "Samsung Electronics"
+      ],
+      "matched_aliases": [
+        "Samsung Electronics"
+      ],
+      "is_new": true
+    },
+    {
+      "article_key": "https://www.japantimes.co.jp/business/2026/11/29/samsung-humanoid-robot-debut",
+      "canonical_link": "https://www.japantimes.co.jp/business/2026/11/29/samsung-humanoid-robot-debut",
+      "link": "https://www.japantimes.co.jp/business/2026/11/29/samsung-humanoid-robot-debut/",
+      "title": "Samsung Electronics gears up for debut of its first humanoid robot",
+      "summary": "Samsung Electronics 관련 기사다. 기사 제목은 'Samsung Electronics gears up for debut of its first humanoid robot'이다. The South Korean firm plans to showcase the robot at the Consumer Electronics Show in Las Vegas. The demonstration on Thursday at Samsung’s robotics research hub in Seoul, attended by Roh, focused on full-body control and the robot’s ability to pick up and manipulate objects using its arms and hands, the person said Samsung is focusing on hand manipulation, a key challenge for humanoid robots that must reliably grasp, turn and reposition objects to perform factory tasks, the person said. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "original_title": "Samsung Electronics gears up for debut of its first humanoid robot",
+      "original_summary": "The South Korean firm plans to showcase the robot at the Consumer Electronics Show in Las Vegas.",
+      "company_summary": "Samsung Electronics 관련 기사다. 기사 제목은 'Samsung Electronics gears up for debut of its first humanoid robot'이다. The South Korean firm plans to showcase the robot at the Consumer Electronics Show in Las Vegas. The demonstration on Thursday at Samsung’s robotics research hub in Seoul, attended by Roh, focused on full-body control and the robot’s ability to pick up and manipulate objects using its arms and hands, the person said Samsung is focusing on hand manipulation, a key challenge for humanoid robots that must reliably grasp, turn and reposition objects to perform factory tasks, the person said. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "published_at": "2026-11-29T05:31:00+00:00",
+      "source_id": "japan_times_topstories",
+      "source_name": "The Japan Times",
+      "country_code": "JP",
+      "country_name_ko": "일본",
+      "source_language": "en",
+      "matched_companies": [
+        "Samsung Electronics"
+      ],
+      "matched_aliases": [
+        "Samsung Electronics"
+      ],
+      "is_new": true
+    },
+    {
+      "article_key": "https://economictimes.indiatimes.com/industry/cons-products/electronics/samsung-joins-tesla-chinas-unitree-in-humanoid-robot-race-plans-january-debut-of-prototype-what-we-know/articleshow/136259000.cms",
+      "canonical_link": "https://economictimes.indiatimes.com/industry/cons-products/electronics/samsung-joins-tesla-chinas-unitree-in-humanoid-robot-race-plans-january-debut-of-prototype-what-we-know/articleshow/136259000.cms",
+      "link": "https://economictimes.indiatimes.com/industry/cons-products/electronics/samsung-joins-tesla-chinas-unitree-in-humanoid-robot-race-plans-january-debut-of-prototype-what-we-know/articleshow/136259000.cms",
+      "title": "Samsung joins Tesla, China's Unitree in humanoid robot race; plans January debut of prototype: What we know",
+      "summary": "Samsung Electronics 관련 기사다. 기사 제목은 'Samsung joins Tesla, China's Unitree in humanoid robot race; plans January debut of prototype: What we know'이다. Samsung Electronics is preparing to unveil its first humanoid robot prototype at the Consumer Electronics Show (CES) in Las Vegas in January, following a demonstration to its board. The company is focusing on improving the robot's ability to control its movements and manipulate objects, a key challenge for industrial applications. Samsung aims to introduce humanoid robots into its manufacturing processes by 2030 and is also exploring their potential for household tasks and elderly care. The company is focusing on improving the robot's ability to control its movements and manipulate objects, a key challenge for industrial applications Samsung aims to introduce humanoid robots into its manufacturing processes by 2030 and is also exploring their potential for household tasks and elderly care Reuters AI, robots and new technology (Representative image) Samsung Electronics presented its humanoid robot prototype to its board last week and plans to unveil the model to the public in January, a person familiar with the matter said, as the maker of memory chips and smartphones seeks new growth drivers The planned debut follows Samsung's creation in July of its Robotics eXperience (RX) unit, which reports directly to co-CEO TM Roh and oversees robotics research and development, long-term strategy and commercialization The demonstration on Thursday at Samsung's robotics research hub in Seoul, attended by Roh, focused on full-body control and the robot's ability to pick up and manipulate objects using its arms and hands, the person said. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "original_title": "Samsung joins Tesla, China's Unitree in humanoid robot race; plans January debut of prototype: What we know",
+      "original_summary": "Samsung Electronics is preparing to unveil its first humanoid robot prototype at the Consumer Electronics Show (CES) in Las Vegas in January, following a demonstration to its board. The company is focusing on improving the robot's ability to control its movements and manipulate objects, a key challenge for industrial applications. Samsung aims to introduce humanoid robots into its manufacturing processes by 2030 and is also exploring their potential for household tasks and elderly care.",
+      "company_summary": "Samsung Electronics 관련 기사다. 기사 제목은 'Samsung joins Tesla, China's Unitree in humanoid robot race; plans January debut of prototype: What we know'이다. Samsung Electronics is preparing to unveil its first humanoid robot prototype at the Consumer Electronics Show (CES) in Las Vegas in January, following a demonstration to its board. The company is focusing on improving the robot's ability to control its movements and manipulate objects, a key challenge for industrial applications. Samsung aims to introduce humanoid robots into its manufacturing processes by 2030 and is also exploring their potential for household tasks and elderly care. The company is focusing on improving the robot's ability to control its movements and manipulate objects, a key challenge for industrial applications Samsung aims to introduce humanoid robots into its manufacturing processes by 2030 and is also exploring their potential for household tasks and elderly care Reuters AI, robots and new technology (Representative image) Samsung Electronics presented its humanoid robot prototype to its board last week and plans to unveil the model to the public in January, a person familiar with the matter said, as the maker of memory chips and smartphones seeks new growth drivers The planned debut follows Samsung's creation in July of its Robotics eXperience (RX) unit, which reports directly to co-CEO TM Roh and oversees robotics research and development, long-term strategy and commercialization The demonstration on Thursday at Samsung's robotics research hub in Seoul, attended by Roh, focused on full-body control and the robot's ability to pick up and manipulate objects using its arms and hands, the person said. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "published_at": "2026-11-29T03:36:35+00:00",
+      "source_id": "economic_times_industry",
+      "source_name": "The Economic Times Industry",
+      "country_code": "IN",
+      "country_name_ko": "인도",
+      "source_language": "en",
+      "matched_companies": [
+        "Samsung Electronics"
+      ],
+      "matched_aliases": [
+        "Samsung Electronics"
+      ],
+      "is_new": true
+    }
+  ],
   "source_runs": [
     {
       "source_id": "nyt_business",
@@ -133,7 +273,7 @@
       "country_code": "JP",
       "success": true,
       "item_count": 30,
-      "matched_count": 0,
+      "matched_count": 1,
       "error": ""
     },
     {
@@ -222,7 +362,7 @@
       "source_name": "Deutsche Welle World",
       "country_code": "DE",
       "success": true,
-      "item_count": 11,
+      "item_count": 12,
       "matched_count": 0,
       "error": ""
     },
@@ -240,7 +380,7 @@
       "source_name": "tagesschau Wirtschaft",
       "country_code": "DE",
       "success": true,
-      "item_count": 31,
+      "item_count": 32,
       "matched_count": 0,
       "error": ""
     },
@@ -267,7 +407,7 @@
       "source_name": "BBC Business",
       "country_code": "GB",
       "success": true,
-      "item_count": 53,
+      "item_count": 54,
       "matched_count": 0,
       "error": ""
     },
@@ -276,7 +416,7 @@
       "source_name": "BBC World",
       "country_code": "GB",
       "success": true,
-      "item_count": 22,
+      "item_count": 25,
       "matched_count": 0,
       "error": ""
     },
@@ -312,7 +452,7 @@
       "source_name": "The Guardian Business",
       "country_code": "GB",
       "success": true,
-      "item_count": 20,
+      "item_count": 19,
       "matched_count": 0,
       "error": ""
     },
@@ -502,7 +642,7 @@
       "country_code": "IN",
       "success": true,
       "item_count": 50,
-      "matched_count": 0,
+      "matched_count": 1,
       "error": ""
     },
     {
@@ -511,7 +651,7 @@
       "country_code": "IN",
       "success": true,
       "item_count": 50,
-      "matched_count": 0,
+      "matched_count": 1,
       "error": ""
     },
     {
@@ -537,7 +677,7 @@
       "source_name": "CNA Business",
       "country_code": "SG",
       "success": true,
-      "item_count": 20,
+      "item_count": 7,
       "matched_count": 0,
       "error": ""
     },
@@ -546,7 +686,7 @@
       "source_name": "CNA Asia",
       "country_code": "SG",
       "success": true,
-      "item_count": 20,
+      "item_count": 19,
       "matched_count": 0,
       "error": ""
     },
@@ -564,7 +704,7 @@
       "source_name": "The Straits Times Business",
       "country_code": "SG",
       "success": true,
-      "item_count": 23,
+      "item_count": 13,
       "matched_count": 0,
       "error": ""
     },
@@ -609,7 +749,7 @@
       "source_name": "Taipei Times",
       "country_code": "TW",
       "success": true,
-      "item_count": 38,
+      "item_count": 48,
       "matched_count": 0,
       "error": ""
     },
