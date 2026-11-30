@@ -1,41 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-11-30T04:17:52.375997+00:00",
+  "last_run_at": "2026-11-30T22:41:35.787696+00:00",
   "seen_articles": {
-    "https://www.thehindubusinessline.com/news/hyundai-motor-group-to-invest-147-lakh-crore-till-2032/article71580464.ece": {
-      "title": "Hyundai Motor Group to invest ₹1.47 lakh crore till 2032",
-      "link": "https://www.thehindubusinessline.com/news/hyundai-motor-group-to-invest-147-lakh-crore-till-2032/article71580464.ece",
-      "source_name": "BusinessLine Companies",
-      "country_code": "IN",
-      "companies": [
-        "Hyundai Motor",
-        "Kia"
-      ],
-      "first_seen_at": "2026-10-13T16:48:29.858019+00:00",
-      "last_seen_at": "2026-10-16T13:50:33.432591+00:00"
-    },
-    "https://www.thehindubusinessline.com/companies/hyundai-bets-on-talegaon-as-export-hub-capacity-expansion-fuels-growth-ambitions/article71576820.ece": {
-      "title": "Hyundai bets on Talegaon as export hub, capacity expansion fuels growth ambitions",
-      "link": "https://www.thehindubusinessline.com/companies/hyundai-bets-on-talegaon-as-export-hub-capacity-expansion-fuels-growth-ambitions/article71576820.ece",
-      "source_name": "BusinessLine Companies",
-      "country_code": "IN",
-      "companies": [
-        "Hyundai Motor"
-      ],
-      "first_seen_at": "2026-10-13T16:48:29.858019+00:00",
-      "last_seen_at": "2026-10-16T13:50:33.432591+00:00"
-    },
-    "https://www.thehindubusinessline.com/companies/nexon-geochem-to-set-up-1250-crore-rare-earth-permanent-magnet-facility-in-andhra-pradesh/article71582826.ece": {
-      "title": "Nexon Geochem to set up ₹1,250-crore rare-earth permanent magnet facility in Andhra Pradesh",
-      "link": "https://www.thehindubusinessline.com/companies/nexon-geochem-to-set-up-1250-crore-rare-earth-permanent-magnet-facility-in-andhra-pradesh/article71582826.ece",
-      "source_name": "BusinessLine Companies",
-      "country_code": "IN",
-      "companies": [
-        "Nexon"
-      ],
-      "first_seen_at": "2026-10-14T14:24:26.931445+00:00",
-      "last_seen_at": "2026-10-16T13:50:33.432591+00:00"
-    },
     "https://www.thehindubusinessline.com/companies/hyundai-eyes-number-2-spot-again-with-pune-expansion-capacity-boost-and-new-models/article71583515.ece": {
       "title": "Hyundai eyes number 2 spot again with Pune expansion, capacity boost and new models",
       "link": "https://www.thehindubusinessline.com/companies/hyundai-eyes-number-2-spot-again-with-pune-expansion-capacity-boost-and-new-models/article71583515.ece",
@@ -46,17 +12,6 @@
       ],
       "first_seen_at": "2026-10-15T01:17:56.441140+00:00",
       "last_seen_at": "2026-10-17T01:10:36.080691+00:00"
-    },
-    "https://www.cnbc.com/2026/10/15/memory-stocks-micron-sk-hynix-samsung-china.html": {
-      "title": "Memory stocks are getting hammered. China and a 2029 oversupply are the big worries",
-      "link": "https://www.cnbc.com/2026/10/15/memory-stocks-micron-sk-hynix-samsung-china.html",
-      "source_name": "CNBC World News",
-      "country_code": "US",
-      "companies": [
-        "SK hynix"
-      ],
-      "first_seen_at": "2026-10-15T14:02:13.361522+00:00",
-      "last_seen_at": "2026-10-16T13:50:33.432591+00:00"
     },
     "https://www.thehindubusinessline.com/companies/nexon-geochem-inks-mou-for-rare-earth-permanent-magnet-facility-in-andhra-pradesh/article71586992.ece": {
       "title": "Nexon Geochem inks MoU for rare earth permanent magnet facility in Andhra Pradesh",
@@ -79,17 +34,6 @@
       ],
       "first_seen_at": "2026-10-15T14:02:13.361522+00:00",
       "last_seen_at": "2026-10-17T12:47:49.708963+00:00"
-    },
-    "https://economictimes.indiatimes.com/tech/technology/sk-hynix-conditions-new-us-factory-on-more-us-chip-equipment-exports-to-china-sources-say/articleshow/134956254.cms": {
-      "title": "SK Hynix conditions new US factory on more US chip equipment exports to China",
-      "link": "https://economictimes.indiatimes.com/tech/technology/sk-hynix-conditions-new-us-factory-on-more-us-chip-equipment-exports-to-china-sources-say/articleshow/134956254.cms",
-      "source_name": "The Economic Times Tech",
-      "country_code": "IN",
-      "companies": [
-        "SK hynix"
-      ],
-      "first_seen_at": "2026-10-15T14:02:13.361522+00:00",
-      "last_seen_at": "2026-10-16T13:50:33.432591+00:00"
     },
     "https://www.cnbc.com/2026/10/16/bts-concerts-hybe-katseye-cortis.html": {
       "title": "Hybe shares jump 10% as K-pop sensation BTS' tour lifts earnings hopes",
@@ -1099,7 +1043,7 @@
         "Samsung Electronics"
       ],
       "first_seen_at": "2026-11-29T17:57:10.446210+00:00",
-      "last_seen_at": "2026-11-30T04:17:52.375997+00:00"
+      "last_seen_at": "2026-11-30T22:41:35.787696+00:00"
     },
     "https://www.japantimes.co.jp/business/2026/11/29/samsung-humanoid-robot-debut": {
       "title": "Samsung Electronics gears up for debut of its first humanoid robot",
