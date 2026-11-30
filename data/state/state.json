@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-11-29T17:57:10.446210+00:00",
+  "last_run_at": "2026-11-30T04:17:52.375997+00:00",
   "seen_articles": {
-    "https://www.thehindubusinessline.com/companies/automakers-build-up-inventory-to-meet-festive-season-demand/article71542971.ece": {
-      "title": "Automakers build up inventory to meet festive season demand",
-      "link": "https://www.thehindubusinessline.com/companies/automakers-build-up-inventory-to-meet-festive-season-demand/article71542971.ece",
-      "source_name": "BusinessLine Companies",
-      "country_code": "IN",
-      "companies": [
-        "Hyundai Motor"
-      ],
-      "first_seen_at": "2026-10-04T14:42:16.382832+00:00",
-      "last_seen_at": "2026-10-16T01:03:38.508448+00:00"
-    },
     "https://www.thehindubusinessline.com/news/hyundai-motor-group-to-invest-147-lakh-crore-till-2032/article71580464.ece": {
       "title": "Hyundai Motor Group to invest ₹1.47 lakh crore till 2032",
       "link": "https://www.thehindubusinessline.com/news/hyundai-motor-group-to-invest-147-lakh-crore-till-2032/article71580464.ece",
@@ -1110,7 +1099,7 @@
         "Samsung Electronics"
       ],
       "first_seen_at": "2026-11-29T17:57:10.446210+00:00",
-      "last_seen_at": "2026-11-29T17:57:10.446210+00:00"
+      "last_seen_at": "2026-11-30T04:17:52.375997+00:00"
     },
     "https://www.japantimes.co.jp/business/2026/11/29/samsung-humanoid-robot-debut": {
       "title": "Samsung Electronics gears up for debut of its first humanoid robot",
@@ -1132,7 +1121,7 @@
         "Samsung Electronics"
       ],
       "first_seen_at": "2026-11-29T17:57:10.446210+00:00",
-      "last_seen_at": "2026-11-29T17:57:10.446210+00:00"
+      "last_seen_at": "2026-11-30T04:17:52.375997+00:00"
     }
   }
 }
