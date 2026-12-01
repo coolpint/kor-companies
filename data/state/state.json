@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-11-30T22:41:35.787696+00:00",
+  "last_run_at": "2026-12-01T11:54:47.545764+00:00",
   "seen_articles": {
-    "https://www.thehindubusinessline.com/companies/hyundai-eyes-number-2-spot-again-with-pune-expansion-capacity-boost-and-new-models/article71583515.ece": {
-      "title": "Hyundai eyes number 2 spot again with Pune expansion, capacity boost and new models",
-      "link": "https://www.thehindubusinessline.com/companies/hyundai-eyes-number-2-spot-again-with-pune-expansion-capacity-boost-and-new-models/article71583515.ece",
-      "source_name": "BusinessLine Companies",
-      "country_code": "IN",
-      "companies": [
-        "Hyundai Motor"
-      ],
-      "first_seen_at": "2026-10-15T01:17:56.441140+00:00",
-      "last_seen_at": "2026-10-17T01:10:36.080691+00:00"
-    },
     "https://www.thehindubusinessline.com/companies/nexon-geochem-inks-mou-for-rare-earth-permanent-magnet-facility-in-andhra-pradesh/article71586992.ece": {
       "title": "Nexon Geochem inks MoU for rare earth permanent magnet facility in Andhra Pradesh",
       "link": "https://www.thehindubusinessline.com/companies/nexon-geochem-inks-mou-for-rare-earth-permanent-magnet-facility-in-andhra-pradesh/article71586992.ece",
@@ -1066,6 +1055,28 @@
       ],
       "first_seen_at": "2026-11-29T17:57:10.446210+00:00",
       "last_seen_at": "2026-11-30T04:17:52.375997+00:00"
+    },
+    "https://www.channelnewsasia.com/business/sk-hynix-denies-report-it-plans-start-building-ohio-chip-plant-year-6595661": {
+      "title": "SK Hynix denies report it plans to start building Ohio chip plant this year",
+      "link": "https://www.channelnewsasia.com/business/sk-hynix-denies-report-it-plans-start-building-ohio-chip-plant-year-6595661",
+      "source_name": "CNA Business",
+      "country_code": "SG",
+      "companies": [
+        "SK hynix"
+      ],
+      "first_seen_at": "2026-12-01T11:54:47.545764+00:00",
+      "last_seen_at": "2026-12-01T11:54:47.545764+00:00"
+    },
+    "https://www.thehindubusinessline.com/companies/hyundai-motor-force-motors-report-positive-sales-in-november/article71763800.ece": {
+      "title": "Hyundai Motor, Force Motors report positive sales in November",
+      "link": "https://www.thehindubusinessline.com/companies/hyundai-motor-force-motors-report-positive-sales-in-november/article71763800.ece",
+      "source_name": "BusinessLine Companies",
+      "country_code": "IN",
+      "companies": [
+        "Hyundai Motor"
+      ],
+      "first_seen_at": "2026-12-01T11:54:47.545764+00:00",
+      "last_seen_at": "2026-12-01T11:54:47.545764+00:00"
     }
   }
 }

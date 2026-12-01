@@ -1,36 +1,108 @@
 {
-  "run_at": "2026-11-30T22:41:35.787696+00:00",
+  "run_at": "2026-12-01T11:54:47.545764+00:00",
   "summary": {
     "source_count": 73,
     "success_count": 67,
     "failed_count": 6,
-    "matched_count": 1,
-    "new_count": 0
+    "matched_count": 2,
+    "new_count": 2
   },
-  "new_articles": [],
-  "matched_articles": [
+  "new_articles": [
     {
-      "article_key": "https://economictimes.indiatimes.com/tech/technology/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/articleshow/136265084.cms",
-      "canonical_link": "https://economictimes.indiatimes.com/tech/technology/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/articleshow/136265084.cms",
-      "link": "https://economictimes.indiatimes.com/tech/technology/samsung-electronics-gears-up-for-debut-of-its-first-humanoid-robot/articleshow/136265084.cms",
-      "title": "Samsung Electronics gears up for debut of its first humanoid robot",
-      "summary": "Samsung Electronics 관련 기사다. 기사 제목은 'Samsung Electronics gears up for debut of its first humanoid robot'이다. Samsung Electronics presented its humanoid robot prototype to its board last week and plans to unveil the model to the public in January, a person familiar with the matter said, as the maker of memory chips and smartphones seeks new growth drivers. Listen to this article in summarized format Reuters FILE PHOTO: A Samsung Electronics logo and a computer motherboard appear in this illustration taken August 25, 2025 Samsung Electronics presented its humanoid robot prototype to its board last week and plans to unveil the model to the public in January, a person familiar with the matter said, as the maker of memory chips and smartphones seeks new growth drivers The planned debut follows Samsung 's creation in July of its Robotics eXperience (RX) unit, which reports directly to co-CEO TM Roh and oversees robotics research and development, long-term strategy and commercialization The demonstration on Thursday at Samsung's robotics research hub in Seoul, attended by Roh, focused on full-body control and the robot's ability to pick up and manipulate objects using its arms and hands, the person said. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
-      "original_title": "Samsung Electronics gears up for debut of its first humanoid robot",
-      "original_summary": "Samsung Electronics presented its humanoid robot prototype to its board last week and plans to unveil the model to the public in January, a person familiar with the matter said, as the maker of memory chips and smartphones seeks new growth drivers.",
-      "company_summary": "Samsung Electronics 관련 기사다. 기사 제목은 'Samsung Electronics gears up for debut of its first humanoid robot'이다. Samsung Electronics presented its humanoid robot prototype to its board last week and plans to unveil the model to the public in January, a person familiar with the matter said, as the maker of memory chips and smartphones seeks new growth drivers. Listen to this article in summarized format Reuters FILE PHOTO: A Samsung Electronics logo and a computer motherboard appear in this illustration taken August 25, 2025 Samsung Electronics presented its humanoid robot prototype to its board last week and plans to unveil the model to the public in January, a person familiar with the matter said, as the maker of memory chips and smartphones seeks new growth drivers The planned debut follows Samsung 's creation in July of its Robotics eXperience (RX) unit, which reports directly to co-CEO TM Roh and oversees robotics research and development, long-term strategy and commercialization The demonstration on Thursday at Samsung's robotics research hub in Seoul, attended by Roh, focused on full-body control and the robot's ability to pick up and manipulate objects using its arms and hands, the person said. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
-      "published_at": "2026-11-29T11:02:27+00:00",
-      "source_id": "economic_times_tech",
-      "source_name": "The Economic Times Tech",
+      "article_key": "https://www.channelnewsasia.com/business/sk-hynix-denies-report-it-plans-start-building-ohio-chip-plant-year-6595661",
+      "canonical_link": "https://www.channelnewsasia.com/business/sk-hynix-denies-report-it-plans-start-building-ohio-chip-plant-year-6595661",
+      "link": "https://www.channelnewsasia.com/business/sk-hynix-denies-report-it-plans-start-building-ohio-chip-plant-year-6595661",
+      "title": "SK Hynix denies report it plans to start building Ohio chip plant this year",
+      "summary": "SK hynix 관련 기사다. 기사 제목은 'SK Hynix denies report it plans to start building Ohio chip plant this year'이다. Channel NewsAsia is an English-language news organization based in Singapore. SEOUL, Dec 1 : South Korean chipmaker SK Hynix denied on Tuesday a media report that said it aims to start construction of a DRAM memory chip plant in the US state of Ohio by the end of this year. SK Hynix said in a regulatory filing it has not pursued such a plan, adding that it is considering various measur. Give it a try Click here to return to FAST Tap here to return to FAST FAST SEOUL, Dec 1 : South Korean chipmaker SK Hynix denied on Tuesday a media report that said it aims to start construction of a DRAM memory chip plant in the US state of Ohio by the end of this year SK Hynix said in a regulatory filing it has not pursued such a plan, adding that it is considering various measures to strengthen its memory chip business South Korea's Maeil Business Newspaper on Tuesday reported that SK Hynix aims to begin construction of the proposed Ohio factory before US tax credits for chip manufacturing expire this year Reuters reported in September that SK Hynix was in talks with Intel to build the Korean firm's first memory chip factory in the United States in Ohio, to meet robust demand for AI chips. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "original_title": "SK Hynix denies report it plans to start building Ohio chip plant this year",
+      "original_summary": "",
+      "company_summary": "SK hynix 관련 기사다. 기사 제목은 'SK Hynix denies report it plans to start building Ohio chip plant this year'이다. Channel NewsAsia is an English-language news organization based in Singapore. SEOUL, Dec 1 : South Korean chipmaker SK Hynix denied on Tuesday a media report that said it aims to start construction of a DRAM memory chip plant in the US state of Ohio by the end of this year. SK Hynix said in a regulatory filing it has not pursued such a plan, adding that it is considering various measur. Give it a try Click here to return to FAST Tap here to return to FAST FAST SEOUL, Dec 1 : South Korean chipmaker SK Hynix denied on Tuesday a media report that said it aims to start construction of a DRAM memory chip plant in the US state of Ohio by the end of this year SK Hynix said in a regulatory filing it has not pursued such a plan, adding that it is considering various measures to strengthen its memory chip business South Korea's Maeil Business Newspaper on Tuesday reported that SK Hynix aims to begin construction of the proposed Ohio factory before US tax credits for chip manufacturing expire this year Reuters reported in September that SK Hynix was in talks with Intel to build the Korean firm's first memory chip factory in the United States in Ohio, to meet robust demand for AI chips. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "published_at": "2026-12-01T09:13:20+00:00",
+      "source_id": "cna_business",
+      "source_name": "CNA Business",
+      "country_code": "SG",
+      "country_name_ko": "싱가포르",
+      "source_language": "en",
+      "matched_companies": [
+        "SK hynix"
+      ],
+      "matched_aliases": [
+        "SK hynix"
+      ],
+      "is_new": true
+    },
+    {
+      "article_key": "https://www.thehindubusinessline.com/companies/hyundai-motor-force-motors-report-positive-sales-in-november/article71763800.ece",
+      "canonical_link": "https://www.thehindubusinessline.com/companies/hyundai-motor-force-motors-report-positive-sales-in-november/article71763800.ece",
+      "link": "https://www.thehindubusinessline.com/companies/hyundai-motor-force-motors-report-positive-sales-in-november/article71763800.ece",
+      "title": "Hyundai Motor, Force Motors report positive sales in November",
+      "summary": "Hyundai Motor 관련 기사다. 기사 제목은 'Hyundai Motor, Force Motors report positive sales in November'이다. This includes domestic sales of 51,850 units, which has grown by 3% y-o-y, and exports of 18,700 units, which a growth of 13. 3% y-o-y. Hyundai Motor, Force Motors report positive sales in November This includes domestic sales of 51,850 units, which has grown by 3% y-o-y, and exports of 18,700 units, which a growth of 13 com/companies/hyundai-motor-force-motors-report-positive-sales-in-november/article71763800 ece Hyundai Motor India achieved total monthly wholesales (dispatches to dealers) of 70,550 units (domestic + exports) in November, registering 5 | Photo Credit: AMIT DAVE Hyundai Motor India (HMIL) on Tuesday said it achieved total monthly wholesales (dispatches to dealers) of 70,550 units (domestic + exports) in November, registering 5 “Hyundai Motor India Limited continued to witness healthy demand, supported by a strong festive season and momentum extending beyond the festive period as well. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "original_title": "Hyundai Motor, Force Motors report positive sales in November",
+      "original_summary": "This includes domestic sales of 51,850 units, which has grown by 3% y-o-y, and exports of 18,700 units, which a growth of 13.3% y-o-y.",
+      "company_summary": "Hyundai Motor 관련 기사다. 기사 제목은 'Hyundai Motor, Force Motors report positive sales in November'이다. This includes domestic sales of 51,850 units, which has grown by 3% y-o-y, and exports of 18,700 units, which a growth of 13. 3% y-o-y. Hyundai Motor, Force Motors report positive sales in November This includes domestic sales of 51,850 units, which has grown by 3% y-o-y, and exports of 18,700 units, which a growth of 13 com/companies/hyundai-motor-force-motors-report-positive-sales-in-november/article71763800 ece Hyundai Motor India achieved total monthly wholesales (dispatches to dealers) of 70,550 units (domestic + exports) in November, registering 5 | Photo Credit: AMIT DAVE Hyundai Motor India (HMIL) on Tuesday said it achieved total monthly wholesales (dispatches to dealers) of 70,550 units (domestic + exports) in November, registering 5 “Hyundai Motor India Limited continued to witness healthy demand, supported by a strong festive season and momentum extending beyond the festive period as well. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "published_at": "2026-12-01T04:32:02+00:00",
+      "source_id": "businessline_companies",
+      "source_name": "BusinessLine Companies",
       "country_code": "IN",
       "country_name_ko": "인도",
       "source_language": "en",
       "matched_companies": [
-        "Samsung Electronics"
+        "Hyundai Motor"
       ],
       "matched_aliases": [
-        "Samsung Electronics"
+        "Hyundai Motor",
+        "Hyundai"
       ],
-      "is_new": false
+      "is_new": true
+    }
+  ],
+  "matched_articles": [
+    {
+      "article_key": "https://www.channelnewsasia.com/business/sk-hynix-denies-report-it-plans-start-building-ohio-chip-plant-year-6595661",
+      "canonical_link": "https://www.channelnewsasia.com/business/sk-hynix-denies-report-it-plans-start-building-ohio-chip-plant-year-6595661",
+      "link": "https://www.channelnewsasia.com/business/sk-hynix-denies-report-it-plans-start-building-ohio-chip-plant-year-6595661",
+      "title": "SK Hynix denies report it plans to start building Ohio chip plant this year",
+      "summary": "SK hynix 관련 기사다. 기사 제목은 'SK Hynix denies report it plans to start building Ohio chip plant this year'이다. Channel NewsAsia is an English-language news organization based in Singapore. SEOUL, Dec 1 : South Korean chipmaker SK Hynix denied on Tuesday a media report that said it aims to start construction of a DRAM memory chip plant in the US state of Ohio by the end of this year. SK Hynix said in a regulatory filing it has not pursued such a plan, adding that it is considering various measur. Give it a try Click here to return to FAST Tap here to return to FAST FAST SEOUL, Dec 1 : South Korean chipmaker SK Hynix denied on Tuesday a media report that said it aims to start construction of a DRAM memory chip plant in the US state of Ohio by the end of this year SK Hynix said in a regulatory filing it has not pursued such a plan, adding that it is considering various measures to strengthen its memory chip business South Korea's Maeil Business Newspaper on Tuesday reported that SK Hynix aims to begin construction of the proposed Ohio factory before US tax credits for chip manufacturing expire this year Reuters reported in September that SK Hynix was in talks with Intel to build the Korean firm's first memory chip factory in the United States in Ohio, to meet robust demand for AI chips. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "original_title": "SK Hynix denies report it plans to start building Ohio chip plant this year",
+      "original_summary": "",
+      "company_summary": "SK hynix 관련 기사다. 기사 제목은 'SK Hynix denies report it plans to start building Ohio chip plant this year'이다. Channel NewsAsia is an English-language news organization based in Singapore. SEOUL, Dec 1 : South Korean chipmaker SK Hynix denied on Tuesday a media report that said it aims to start construction of a DRAM memory chip plant in the US state of Ohio by the end of this year. SK Hynix said in a regulatory filing it has not pursued such a plan, adding that it is considering various measur. Give it a try Click here to return to FAST Tap here to return to FAST FAST SEOUL, Dec 1 : South Korean chipmaker SK Hynix denied on Tuesday a media report that said it aims to start construction of a DRAM memory chip plant in the US state of Ohio by the end of this year SK Hynix said in a regulatory filing it has not pursued such a plan, adding that it is considering various measures to strengthen its memory chip business South Korea's Maeil Business Newspaper on Tuesday reported that SK Hynix aims to begin construction of the proposed Ohio factory before US tax credits for chip manufacturing expire this year Reuters reported in September that SK Hynix was in talks with Intel to build the Korean firm's first memory chip factory in the United States in Ohio, to meet robust demand for AI chips. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "published_at": "2026-12-01T09:13:20+00:00",
+      "source_id": "cna_business",
+      "source_name": "CNA Business",
+      "country_code": "SG",
+      "country_name_ko": "싱가포르",
+      "source_language": "en",
+      "matched_companies": [
+        "SK hynix"
+      ],
+      "matched_aliases": [
+        "SK hynix"
+      ],
+      "is_new": true
+    },
+    {
+      "article_key": "https://www.thehindubusinessline.com/companies/hyundai-motor-force-motors-report-positive-sales-in-november/article71763800.ece",
+      "canonical_link": "https://www.thehindubusinessline.com/companies/hyundai-motor-force-motors-report-positive-sales-in-november/article71763800.ece",
+      "link": "https://www.thehindubusinessline.com/companies/hyundai-motor-force-motors-report-positive-sales-in-november/article71763800.ece",
+      "title": "Hyundai Motor, Force Motors report positive sales in November",
+      "summary": "Hyundai Motor 관련 기사다. 기사 제목은 'Hyundai Motor, Force Motors report positive sales in November'이다. This includes domestic sales of 51,850 units, which has grown by 3% y-o-y, and exports of 18,700 units, which a growth of 13. 3% y-o-y. Hyundai Motor, Force Motors report positive sales in November This includes domestic sales of 51,850 units, which has grown by 3% y-o-y, and exports of 18,700 units, which a growth of 13 com/companies/hyundai-motor-force-motors-report-positive-sales-in-november/article71763800 ece Hyundai Motor India achieved total monthly wholesales (dispatches to dealers) of 70,550 units (domestic + exports) in November, registering 5 | Photo Credit: AMIT DAVE Hyundai Motor India (HMIL) on Tuesday said it achieved total monthly wholesales (dispatches to dealers) of 70,550 units (domestic + exports) in November, registering 5 “Hyundai Motor India Limited continued to witness healthy demand, supported by a strong festive season and momentum extending beyond the festive period as well. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "original_title": "Hyundai Motor, Force Motors report positive sales in November",
+      "original_summary": "This includes domestic sales of 51,850 units, which has grown by 3% y-o-y, and exports of 18,700 units, which a growth of 13.3% y-o-y.",
+      "company_summary": "Hyundai Motor 관련 기사다. 기사 제목은 'Hyundai Motor, Force Motors report positive sales in November'이다. This includes domestic sales of 51,850 units, which has grown by 3% y-o-y, and exports of 18,700 units, which a growth of 13. 3% y-o-y. Hyundai Motor, Force Motors report positive sales in November This includes domestic sales of 51,850 units, which has grown by 3% y-o-y, and exports of 18,700 units, which a growth of 13 com/companies/hyundai-motor-force-motors-report-positive-sales-in-november/article71763800 ece Hyundai Motor India achieved total monthly wholesales (dispatches to dealers) of 70,550 units (domestic + exports) in November, registering 5 | Photo Credit: AMIT DAVE Hyundai Motor India (HMIL) on Tuesday said it achieved total monthly wholesales (dispatches to dealers) of 70,550 units (domestic + exports) in November, registering 5 “Hyundai Motor India Limited continued to witness healthy demand, supported by a strong festive season and momentum extending beyond the festive period as well. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "published_at": "2026-12-01T04:32:02+00:00",
+      "source_id": "businessline_companies",
+      "source_name": "BusinessLine Companies",
+      "country_code": "IN",
+      "country_name_ko": "인도",
+      "source_language": "en",
+      "matched_companies": [
+        "Hyundai Motor"
+      ],
+      "matched_aliases": [
+        "Hyundai Motor",
+        "Hyundai"
+      ],
+      "is_new": true
     }
   ],
   "source_runs": [
@@ -264,7 +336,7 @@
       "source_name": "tagesschau Wirtschaft",
       "country_code": "DE",
       "success": true,
-      "item_count": 26,
+      "item_count": 34,
       "matched_count": 0,
       "error": ""
     },
@@ -291,7 +363,7 @@
       "source_name": "BBC Business",
       "country_code": "GB",
       "success": true,
-      "item_count": 54,
+      "item_count": 52,
       "matched_count": 0,
       "error": ""
     },
@@ -300,7 +372,7 @@
       "source_name": "BBC World",
       "country_code": "GB",
       "success": true,
-      "item_count": 31,
+      "item_count": 23,
       "matched_count": 0,
       "error": ""
     },
@@ -535,7 +607,7 @@
       "country_code": "IN",
       "success": true,
       "item_count": 50,
-      "matched_count": 1,
+      "matched_count": 0,
       "error": ""
     },
     {
@@ -544,7 +616,7 @@
       "country_code": "IN",
       "success": true,
       "item_count": 60,
-      "matched_count": 0,
+      "matched_count": 1,
       "error": ""
     },
     {
@@ -562,7 +634,7 @@
       "country_code": "SG",
       "success": true,
       "item_count": 20,
-      "matched_count": 0,
+      "matched_count": 1,
       "error": ""
     },
     {
@@ -588,7 +660,7 @@
       "source_name": "The Straits Times Business",
       "country_code": "SG",
       "success": true,
-      "item_count": 29,
+      "item_count": 40,
       "matched_count": 0,
       "error": ""
     },
