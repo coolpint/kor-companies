@@ -1,106 +1,150 @@
 {
-  "run_at": "2026-12-01T11:54:47.545764+00:00",
+  "run_at": "2026-12-02T18:17:43.290750+00:00",
   "summary": {
     "source_count": 73,
     "success_count": 67,
     "failed_count": 6,
-    "matched_count": 2,
-    "new_count": 2
+    "matched_count": 3,
+    "new_count": 3
   },
   "new_articles": [
     {
-      "article_key": "https://www.channelnewsasia.com/business/sk-hynix-denies-report-it-plans-start-building-ohio-chip-plant-year-6595661",
-      "canonical_link": "https://www.channelnewsasia.com/business/sk-hynix-denies-report-it-plans-start-building-ohio-chip-plant-year-6595661",
-      "link": "https://www.channelnewsasia.com/business/sk-hynix-denies-report-it-plans-start-building-ohio-chip-plant-year-6595661",
-      "title": "SK Hynix denies report it plans to start building Ohio chip plant this year",
-      "summary": "SK hynix 관련 기사다. 기사 제목은 'SK Hynix denies report it plans to start building Ohio chip plant this year'이다. Channel NewsAsia is an English-language news organization based in Singapore. SEOUL, Dec 1 : South Korean chipmaker SK Hynix denied on Tuesday a media report that said it aims to start construction of a DRAM memory chip plant in the US state of Ohio by the end of this year. SK Hynix said in a regulatory filing it has not pursued such a plan, adding that it is considering various measur. Give it a try Click here to return to FAST Tap here to return to FAST FAST SEOUL, Dec 1 : South Korean chipmaker SK Hynix denied on Tuesday a media report that said it aims to start construction of a DRAM memory chip plant in the US state of Ohio by the end of this year SK Hynix said in a regulatory filing it has not pursued such a plan, adding that it is considering various measures to strengthen its memory chip business South Korea's Maeil Business Newspaper on Tuesday reported that SK Hynix aims to begin construction of the proposed Ohio factory before US tax credits for chip manufacturing expire this year Reuters reported in September that SK Hynix was in talks with Intel to build the Korean firm's first memory chip factory in the United States in Ohio, to meet robust demand for AI chips. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
-      "original_title": "SK Hynix denies report it plans to start building Ohio chip plant this year",
+      "article_key": "https://www.channelnewsasia.com/business/hyundai-backed-motional-launches-driverless-robotaxis-uber-in-las-vegas-6599491",
+      "canonical_link": "https://www.channelnewsasia.com/business/hyundai-backed-motional-launches-driverless-robotaxis-uber-in-las-vegas-6599491",
+      "link": "https://www.channelnewsasia.com/business/hyundai-backed-motional-launches-driverless-robotaxis-uber-in-las-vegas-6599491",
+      "title": "Hyundai-backed Motional launches driverless robotaxis on Uber in Las Vegas",
+      "summary": "Hyundai Motor 관련 기사다. 기사 제목은 'Hyundai-backed Motional launches driverless robotaxis on Uber in Las Vegas'이다. Channel NewsAsia is an English-language news organization based in Singapore. Dec 2 : Hyundai-backed Motional began fully driverless commercial taxi rides on Uber's network in Las Vegas on Wednesday, marking the launch of its first robotaxi service without human safety operators. Motional will initially deploy less than a dozen vehicle on the app, with plans to expand in the coming mont. Get bite-sized news via a new cards interface Give it a try Click here to return to FAST Tap here to return to FAST FAST Dec 2 : Hyundai-backed Motional began fully driverless commercial taxi rides on Uber's network in Las Vegas on Wednesday, marking the launch of its first robotaxi service without human safety operators Motional will initially deploy less than a dozen vehicle on the app, with plans to expand in the coming months Scaling the service, however, would depend on the arrival of a next-generation vehicle platform and lower sensor and computing costs. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "original_title": "Hyundai-backed Motional launches driverless robotaxis on Uber in Las Vegas",
       "original_summary": "",
-      "company_summary": "SK hynix 관련 기사다. 기사 제목은 'SK Hynix denies report it plans to start building Ohio chip plant this year'이다. Channel NewsAsia is an English-language news organization based in Singapore. SEOUL, Dec 1 : South Korean chipmaker SK Hynix denied on Tuesday a media report that said it aims to start construction of a DRAM memory chip plant in the US state of Ohio by the end of this year. SK Hynix said in a regulatory filing it has not pursued such a plan, adding that it is considering various measur. Give it a try Click here to return to FAST Tap here to return to FAST FAST SEOUL, Dec 1 : South Korean chipmaker SK Hynix denied on Tuesday a media report that said it aims to start construction of a DRAM memory chip plant in the US state of Ohio by the end of this year SK Hynix said in a regulatory filing it has not pursued such a plan, adding that it is considering various measures to strengthen its memory chip business South Korea's Maeil Business Newspaper on Tuesday reported that SK Hynix aims to begin construction of the proposed Ohio factory before US tax credits for chip manufacturing expire this year Reuters reported in September that SK Hynix was in talks with Intel to build the Korean firm's first memory chip factory in the United States in Ohio, to meet robust demand for AI chips. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
-      "published_at": "2026-12-01T09:13:20+00:00",
+      "company_summary": "Hyundai Motor 관련 기사다. 기사 제목은 'Hyundai-backed Motional launches driverless robotaxis on Uber in Las Vegas'이다. Channel NewsAsia is an English-language news organization based in Singapore. Dec 2 : Hyundai-backed Motional began fully driverless commercial taxi rides on Uber's network in Las Vegas on Wednesday, marking the launch of its first robotaxi service without human safety operators. Motional will initially deploy less than a dozen vehicle on the app, with plans to expand in the coming mont. Get bite-sized news via a new cards interface Give it a try Click here to return to FAST Tap here to return to FAST FAST Dec 2 : Hyundai-backed Motional began fully driverless commercial taxi rides on Uber's network in Las Vegas on Wednesday, marking the launch of its first robotaxi service without human safety operators Motional will initially deploy less than a dozen vehicle on the app, with plans to expand in the coming months Scaling the service, however, would depend on the arrival of a next-generation vehicle platform and lower sensor and computing costs. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "published_at": "2026-12-02T13:04:49+00:00",
       "source_id": "cna_business",
       "source_name": "CNA Business",
       "country_code": "SG",
       "country_name_ko": "싱가포르",
       "source_language": "en",
       "matched_companies": [
-        "SK hynix"
+        "Hyundai Motor"
       ],
       "matched_aliases": [
-        "SK hynix"
+        "Hyundai"
       ],
       "is_new": true
     },
     {
-      "article_key": "https://www.thehindubusinessline.com/companies/hyundai-motor-force-motors-report-positive-sales-in-november/article71763800.ece",
-      "canonical_link": "https://www.thehindubusinessline.com/companies/hyundai-motor-force-motors-report-positive-sales-in-november/article71763800.ece",
-      "link": "https://www.thehindubusinessline.com/companies/hyundai-motor-force-motors-report-positive-sales-in-november/article71763800.ece",
-      "title": "Hyundai Motor, Force Motors report positive sales in November",
-      "summary": "Hyundai Motor 관련 기사다. 기사 제목은 'Hyundai Motor, Force Motors report positive sales in November'이다. This includes domestic sales of 51,850 units, which has grown by 3% y-o-y, and exports of 18,700 units, which a growth of 13. 3% y-o-y. Hyundai Motor, Force Motors report positive sales in November This includes domestic sales of 51,850 units, which has grown by 3% y-o-y, and exports of 18,700 units, which a growth of 13 com/companies/hyundai-motor-force-motors-report-positive-sales-in-november/article71763800 ece Hyundai Motor India achieved total monthly wholesales (dispatches to dealers) of 70,550 units (domestic + exports) in November, registering 5 | Photo Credit: AMIT DAVE Hyundai Motor India (HMIL) on Tuesday said it achieved total monthly wholesales (dispatches to dealers) of 70,550 units (domestic + exports) in November, registering 5 “Hyundai Motor India Limited continued to witness healthy demand, supported by a strong festive season and momentum extending beyond the festive period as well. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
-      "original_title": "Hyundai Motor, Force Motors report positive sales in November",
-      "original_summary": "This includes domestic sales of 51,850 units, which has grown by 3% y-o-y, and exports of 18,700 units, which a growth of 13.3% y-o-y.",
-      "company_summary": "Hyundai Motor 관련 기사다. 기사 제목은 'Hyundai Motor, Force Motors report positive sales in November'이다. This includes domestic sales of 51,850 units, which has grown by 3% y-o-y, and exports of 18,700 units, which a growth of 13. 3% y-o-y. Hyundai Motor, Force Motors report positive sales in November This includes domestic sales of 51,850 units, which has grown by 3% y-o-y, and exports of 18,700 units, which a growth of 13 com/companies/hyundai-motor-force-motors-report-positive-sales-in-november/article71763800 ece Hyundai Motor India achieved total monthly wholesales (dispatches to dealers) of 70,550 units (domestic + exports) in November, registering 5 | Photo Credit: AMIT DAVE Hyundai Motor India (HMIL) on Tuesday said it achieved total monthly wholesales (dispatches to dealers) of 70,550 units (domestic + exports) in November, registering 5 “Hyundai Motor India Limited continued to witness healthy demand, supported by a strong festive season and momentum extending beyond the festive period as well. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
-      "published_at": "2026-12-01T04:32:02+00:00",
-      "source_id": "businessline_companies",
-      "source_name": "BusinessLine Companies",
-      "country_code": "IN",
-      "country_name_ko": "인도",
+      "article_key": "https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html",
+      "canonical_link": "https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html",
+      "link": "https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html",
+      "title": "Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas",
+      "summary": "Hyundai Motor 관련 기사다. 기사 제목은 'Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas'이다. Autonomous transportation is becoming commonplace, at least in cities that don’t have severe winters like Las Vegas, which will now have three such services. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다. 가능한 경우 본문에서 회사 언급 전후 문맥을 함께 반영했다.",
+      "original_title": "Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas",
+      "original_summary": "Autonomous transportation is becoming commonplace, at least in cities that don’t have severe winters like Las Vegas, which will now have three such services.",
+      "company_summary": "Hyundai Motor 관련 기사다. 기사 제목은 'Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas'이다. Autonomous transportation is becoming commonplace, at least in cities that don’t have severe winters like Las Vegas, which will now have three such services. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다. 가능한 경우 본문에서 회사 언급 전후 문맥을 함께 반영했다.",
+      "published_at": "2026-12-02T13:00:06+00:00",
+      "source_id": "nyt_business",
+      "source_name": "The New York Times Business",
+      "country_code": "US",
+      "country_name_ko": "미국",
       "source_language": "en",
       "matched_companies": [
         "Hyundai Motor"
       ],
       "matched_aliases": [
-        "Hyundai Motor",
         "Hyundai"
+      ],
+      "is_new": true
+    },
+    {
+      "article_key": "https://asia.nikkei.com/business/consumer/south-korea-s-amorepacific-returns-to-japan-luxury-skincare-market",
+      "canonical_link": "https://asia.nikkei.com/business/consumer/south-korea-s-amorepacific-returns-to-japan-luxury-skincare-market",
+      "link": "https://asia.nikkei.com/business/consumer/south-korea-s-amorepacific-returns-to-japan-luxury-skincare-market",
+      "title": "South Korea's Amorepacific returns to Japan luxury skincare market",
+      "summary": "Amorepacific 관련 기사다. 기사 제목은 'South Korea's Amorepacific returns to Japan luxury skincare market'이다. TOKYO -- Amorepacific, South Korea's top cosmetics company, is bringing back its luxury skincare products to Japanese department store shelves next. Success of affordable K-beauty brands opens up opportunities at high end of market. Consumer South Korea's Amorepacific returns to Japan luxury skincare market Success of affordable K-beauty brands opens up opportunities at high end of market Amorepacific opened this pop-up shop at Tokyo's Isetan Shinjuku department store in September and October (Amorepacific) RYOTA NISHIYAMA December 2, 2026 07:35 JST TOKYO -- Amorepacific, South Korea's top cosmetics company, is bringing back its luxury skincare products to Japanese department store shelves next year, counting on greater consumer familiarity with Korean products since its last foray. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "original_title": "South Korea's Amorepacific returns to Japan luxury skincare market",
+      "original_summary": "",
+      "company_summary": "Amorepacific 관련 기사다. 기사 제목은 'South Korea's Amorepacific returns to Japan luxury skincare market'이다. TOKYO -- Amorepacific, South Korea's top cosmetics company, is bringing back its luxury skincare products to Japanese department store shelves next. Success of affordable K-beauty brands opens up opportunities at high end of market. Consumer South Korea's Amorepacific returns to Japan luxury skincare market Success of affordable K-beauty brands opens up opportunities at high end of market Amorepacific opened this pop-up shop at Tokyo's Isetan Shinjuku department store in September and October (Amorepacific) RYOTA NISHIYAMA December 2, 2026 07:35 JST TOKYO -- Amorepacific, South Korea's top cosmetics company, is bringing back its luxury skincare products to Japanese department store shelves next year, counting on greater consumer familiarity with Korean products since its last foray. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "published_at": "2026-12-01T22:35:34+00:00",
+      "source_id": "nikkei_asia",
+      "source_name": "Nikkei Asia",
+      "country_code": "JP",
+      "country_name_ko": "일본",
+      "source_language": "en",
+      "matched_companies": [
+        "Amorepacific"
+      ],
+      "matched_aliases": [
+        "Amorepacific"
       ],
       "is_new": true
     }
   ],
   "matched_articles": [
     {
-      "article_key": "https://www.channelnewsasia.com/business/sk-hynix-denies-report-it-plans-start-building-ohio-chip-plant-year-6595661",
-      "canonical_link": "https://www.channelnewsasia.com/business/sk-hynix-denies-report-it-plans-start-building-ohio-chip-plant-year-6595661",
-      "link": "https://www.channelnewsasia.com/business/sk-hynix-denies-report-it-plans-start-building-ohio-chip-plant-year-6595661",
-      "title": "SK Hynix denies report it plans to start building Ohio chip plant this year",
-      "summary": "SK hynix 관련 기사다. 기사 제목은 'SK Hynix denies report it plans to start building Ohio chip plant this year'이다. Channel NewsAsia is an English-language news organization based in Singapore. SEOUL, Dec 1 : South Korean chipmaker SK Hynix denied on Tuesday a media report that said it aims to start construction of a DRAM memory chip plant in the US state of Ohio by the end of this year. SK Hynix said in a regulatory filing it has not pursued such a plan, adding that it is considering various measur. Give it a try Click here to return to FAST Tap here to return to FAST FAST SEOUL, Dec 1 : South Korean chipmaker SK Hynix denied on Tuesday a media report that said it aims to start construction of a DRAM memory chip plant in the US state of Ohio by the end of this year SK Hynix said in a regulatory filing it has not pursued such a plan, adding that it is considering various measures to strengthen its memory chip business South Korea's Maeil Business Newspaper on Tuesday reported that SK Hynix aims to begin construction of the proposed Ohio factory before US tax credits for chip manufacturing expire this year Reuters reported in September that SK Hynix was in talks with Intel to build the Korean firm's first memory chip factory in the United States in Ohio, to meet robust demand for AI chips. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
-      "original_title": "SK Hynix denies report it plans to start building Ohio chip plant this year",
+      "article_key": "https://www.channelnewsasia.com/business/hyundai-backed-motional-launches-driverless-robotaxis-uber-in-las-vegas-6599491",
+      "canonical_link": "https://www.channelnewsasia.com/business/hyundai-backed-motional-launches-driverless-robotaxis-uber-in-las-vegas-6599491",
+      "link": "https://www.channelnewsasia.com/business/hyundai-backed-motional-launches-driverless-robotaxis-uber-in-las-vegas-6599491",
+      "title": "Hyundai-backed Motional launches driverless robotaxis on Uber in Las Vegas",
+      "summary": "Hyundai Motor 관련 기사다. 기사 제목은 'Hyundai-backed Motional launches driverless robotaxis on Uber in Las Vegas'이다. Channel NewsAsia is an English-language news organization based in Singapore. Dec 2 : Hyundai-backed Motional began fully driverless commercial taxi rides on Uber's network in Las Vegas on Wednesday, marking the launch of its first robotaxi service without human safety operators. Motional will initially deploy less than a dozen vehicle on the app, with plans to expand in the coming mont. Get bite-sized news via a new cards interface Give it a try Click here to return to FAST Tap here to return to FAST FAST Dec 2 : Hyundai-backed Motional began fully driverless commercial taxi rides on Uber's network in Las Vegas on Wednesday, marking the launch of its first robotaxi service without human safety operators Motional will initially deploy less than a dozen vehicle on the app, with plans to expand in the coming months Scaling the service, however, would depend on the arrival of a next-generation vehicle platform and lower sensor and computing costs. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "original_title": "Hyundai-backed Motional launches driverless robotaxis on Uber in Las Vegas",
       "original_summary": "",
-      "company_summary": "SK hynix 관련 기사다. 기사 제목은 'SK Hynix denies report it plans to start building Ohio chip plant this year'이다. Channel NewsAsia is an English-language news organization based in Singapore. SEOUL, Dec 1 : South Korean chipmaker SK Hynix denied on Tuesday a media report that said it aims to start construction of a DRAM memory chip plant in the US state of Ohio by the end of this year. SK Hynix said in a regulatory filing it has not pursued such a plan, adding that it is considering various measur. Give it a try Click here to return to FAST Tap here to return to FAST FAST SEOUL, Dec 1 : South Korean chipmaker SK Hynix denied on Tuesday a media report that said it aims to start construction of a DRAM memory chip plant in the US state of Ohio by the end of this year SK Hynix said in a regulatory filing it has not pursued such a plan, adding that it is considering various measures to strengthen its memory chip business South Korea's Maeil Business Newspaper on Tuesday reported that SK Hynix aims to begin construction of the proposed Ohio factory before US tax credits for chip manufacturing expire this year Reuters reported in September that SK Hynix was in talks with Intel to build the Korean firm's first memory chip factory in the United States in Ohio, to meet robust demand for AI chips. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
-      "published_at": "2026-12-01T09:13:20+00:00",
+      "company_summary": "Hyundai Motor 관련 기사다. 기사 제목은 'Hyundai-backed Motional launches driverless robotaxis on Uber in Las Vegas'이다. Channel NewsAsia is an English-language news organization based in Singapore. Dec 2 : Hyundai-backed Motional began fully driverless commercial taxi rides on Uber's network in Las Vegas on Wednesday, marking the launch of its first robotaxi service without human safety operators. Motional will initially deploy less than a dozen vehicle on the app, with plans to expand in the coming mont. Get bite-sized news via a new cards interface Give it a try Click here to return to FAST Tap here to return to FAST FAST Dec 2 : Hyundai-backed Motional began fully driverless commercial taxi rides on Uber's network in Las Vegas on Wednesday, marking the launch of its first robotaxi service without human safety operators Motional will initially deploy less than a dozen vehicle on the app, with plans to expand in the coming months Scaling the service, however, would depend on the arrival of a next-generation vehicle platform and lower sensor and computing costs. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "published_at": "2026-12-02T13:04:49+00:00",
       "source_id": "cna_business",
       "source_name": "CNA Business",
       "country_code": "SG",
       "country_name_ko": "싱가포르",
       "source_language": "en",
       "matched_companies": [
-        "SK hynix"
+        "Hyundai Motor"
       ],
       "matched_aliases": [
-        "SK hynix"
+        "Hyundai"
       ],
       "is_new": true
     },
     {
-      "article_key": "https://www.thehindubusinessline.com/companies/hyundai-motor-force-motors-report-positive-sales-in-november/article71763800.ece",
-      "canonical_link": "https://www.thehindubusinessline.com/companies/hyundai-motor-force-motors-report-positive-sales-in-november/article71763800.ece",
-      "link": "https://www.thehindubusinessline.com/companies/hyundai-motor-force-motors-report-positive-sales-in-november/article71763800.ece",
-      "title": "Hyundai Motor, Force Motors report positive sales in November",
-      "summary": "Hyundai Motor 관련 기사다. 기사 제목은 'Hyundai Motor, Force Motors report positive sales in November'이다. This includes domestic sales of 51,850 units, which has grown by 3% y-o-y, and exports of 18,700 units, which a growth of 13. 3% y-o-y. Hyundai Motor, Force Motors report positive sales in November This includes domestic sales of 51,850 units, which has grown by 3% y-o-y, and exports of 18,700 units, which a growth of 13 com/companies/hyundai-motor-force-motors-report-positive-sales-in-november/article71763800 ece Hyundai Motor India achieved total monthly wholesales (dispatches to dealers) of 70,550 units (domestic + exports) in November, registering 5 | Photo Credit: AMIT DAVE Hyundai Motor India (HMIL) on Tuesday said it achieved total monthly wholesales (dispatches to dealers) of 70,550 units (domestic + exports) in November, registering 5 “Hyundai Motor India Limited continued to witness healthy demand, supported by a strong festive season and momentum extending beyond the festive period as well. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
-      "original_title": "Hyundai Motor, Force Motors report positive sales in November",
-      "original_summary": "This includes domestic sales of 51,850 units, which has grown by 3% y-o-y, and exports of 18,700 units, which a growth of 13.3% y-o-y.",
-      "company_summary": "Hyundai Motor 관련 기사다. 기사 제목은 'Hyundai Motor, Force Motors report positive sales in November'이다. This includes domestic sales of 51,850 units, which has grown by 3% y-o-y, and exports of 18,700 units, which a growth of 13. 3% y-o-y. Hyundai Motor, Force Motors report positive sales in November This includes domestic sales of 51,850 units, which has grown by 3% y-o-y, and exports of 18,700 units, which a growth of 13 com/companies/hyundai-motor-force-motors-report-positive-sales-in-november/article71763800 ece Hyundai Motor India achieved total monthly wholesales (dispatches to dealers) of 70,550 units (domestic + exports) in November, registering 5 | Photo Credit: AMIT DAVE Hyundai Motor India (HMIL) on Tuesday said it achieved total monthly wholesales (dispatches to dealers) of 70,550 units (domestic + exports) in November, registering 5 “Hyundai Motor India Limited continued to witness healthy demand, supported by a strong festive season and momentum extending beyond the festive period as well. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
-      "published_at": "2026-12-01T04:32:02+00:00",
-      "source_id": "businessline_companies",
-      "source_name": "BusinessLine Companies",
-      "country_code": "IN",
-      "country_name_ko": "인도",
+      "article_key": "https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html",
+      "canonical_link": "https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html",
+      "link": "https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html",
+      "title": "Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas",
+      "summary": "Hyundai Motor 관련 기사다. 기사 제목은 'Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas'이다. Autonomous transportation is becoming commonplace, at least in cities that don’t have severe winters like Las Vegas, which will now have three such services. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다. 가능한 경우 본문에서 회사 언급 전후 문맥을 함께 반영했다.",
+      "original_title": "Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas",
+      "original_summary": "Autonomous transportation is becoming commonplace, at least in cities that don’t have severe winters like Las Vegas, which will now have three such services.",
+      "company_summary": "Hyundai Motor 관련 기사다. 기사 제목은 'Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas'이다. Autonomous transportation is becoming commonplace, at least in cities that don’t have severe winters like Las Vegas, which will now have three such services. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다. 가능한 경우 본문에서 회사 언급 전후 문맥을 함께 반영했다.",
+      "published_at": "2026-12-02T13:00:06+00:00",
+      "source_id": "nyt_business",
+      "source_name": "The New York Times Business",
+      "country_code": "US",
+      "country_name_ko": "미국",
       "source_language": "en",
       "matched_companies": [
         "Hyundai Motor"
       ],
       "matched_aliases": [
-        "Hyundai Motor",
         "Hyundai"
+      ],
+      "is_new": true
+    },
+    {
+      "article_key": "https://asia.nikkei.com/business/consumer/south-korea-s-amorepacific-returns-to-japan-luxury-skincare-market",
+      "canonical_link": "https://asia.nikkei.com/business/consumer/south-korea-s-amorepacific-returns-to-japan-luxury-skincare-market",
+      "link": "https://asia.nikkei.com/business/consumer/south-korea-s-amorepacific-returns-to-japan-luxury-skincare-market",
+      "title": "South Korea's Amorepacific returns to Japan luxury skincare market",
+      "summary": "Amorepacific 관련 기사다. 기사 제목은 'South Korea's Amorepacific returns to Japan luxury skincare market'이다. TOKYO -- Amorepacific, South Korea's top cosmetics company, is bringing back its luxury skincare products to Japanese department store shelves next. Success of affordable K-beauty brands opens up opportunities at high end of market. Consumer South Korea's Amorepacific returns to Japan luxury skincare market Success of affordable K-beauty brands opens up opportunities at high end of market Amorepacific opened this pop-up shop at Tokyo's Isetan Shinjuku department store in September and October (Amorepacific) RYOTA NISHIYAMA December 2, 2026 07:35 JST TOKYO -- Amorepacific, South Korea's top cosmetics company, is bringing back its luxury skincare products to Japanese department store shelves next year, counting on greater consumer familiarity with Korean products since its last foray. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "original_title": "South Korea's Amorepacific returns to Japan luxury skincare market",
+      "original_summary": "",
+      "company_summary": "Amorepacific 관련 기사다. 기사 제목은 'South Korea's Amorepacific returns to Japan luxury skincare market'이다. TOKYO -- Amorepacific, South Korea's top cosmetics company, is bringing back its luxury skincare products to Japanese department store shelves next. Success of affordable K-beauty brands opens up opportunities at high end of market. Consumer South Korea's Amorepacific returns to Japan luxury skincare market Success of affordable K-beauty brands opens up opportunities at high end of market Amorepacific opened this pop-up shop at Tokyo's Isetan Shinjuku department store in September and October (Amorepacific) RYOTA NISHIYAMA December 2, 2026 07:35 JST TOKYO -- Amorepacific, South Korea's top cosmetics company, is bringing back its luxury skincare products to Japanese department store shelves next year, counting on greater consumer familiarity with Korean products since its last foray. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "published_at": "2026-12-01T22:35:34+00:00",
+      "source_id": "nikkei_asia",
+      "source_name": "Nikkei Asia",
+      "country_code": "JP",
+      "country_name_ko": "일본",
+      "source_language": "en",
+      "matched_companies": [
+        "Amorepacific"
+      ],
+      "matched_aliases": [
+        "Amorepacific"
       ],
       "is_new": true
     }
@@ -111,8 +155,8 @@
       "source_name": "The New York Times Business",
       "country_code": "US",
       "success": true,
-      "item_count": 48,
-      "matched_count": 0,
+      "item_count": 49,
+      "matched_count": 1,
       "error": ""
     },
     {
@@ -121,7 +165,7 @@
       "country_code": "US",
       "success": true,
       "item_count": 20,
-      "matched_count": 0,
+      "matched_count": 1,
       "error": ""
     },
     {
@@ -220,7 +264,7 @@
       "country_code": "JP",
       "success": true,
       "item_count": 50,
-      "matched_count": 0,
+      "matched_count": 1,
       "error": ""
     },
     {
@@ -318,7 +362,7 @@
       "source_name": "Deutsche Welle World",
       "country_code": "DE",
       "success": true,
-      "item_count": 12,
+      "item_count": 11,
       "matched_count": 0,
       "error": ""
     },
@@ -336,7 +380,7 @@
       "source_name": "tagesschau Wirtschaft",
       "country_code": "DE",
       "success": true,
-      "item_count": 34,
+      "item_count": 45,
       "matched_count": 0,
       "error": ""
     },
@@ -363,7 +407,7 @@
       "source_name": "BBC Business",
       "country_code": "GB",
       "success": true,
-      "item_count": 52,
+      "item_count": 56,
       "matched_count": 0,
       "error": ""
     },
@@ -372,7 +416,7 @@
       "source_name": "BBC World",
       "country_code": "GB",
       "success": true,
-      "item_count": 23,
+      "item_count": 28,
       "matched_count": 0,
       "error": ""
     },
@@ -435,7 +479,7 @@
       "source_name": "The Independent Business",
       "country_code": "GB",
       "success": true,
-      "item_count": 2,
+      "item_count": 0,
       "matched_count": 0,
       "error": ""
     },
@@ -616,7 +660,7 @@
       "country_code": "IN",
       "success": true,
       "item_count": 60,
-      "matched_count": 1,
+      "matched_count": 0,
       "error": ""
     },
     {
@@ -660,7 +704,7 @@
       "source_name": "The Straits Times Business",
       "country_code": "SG",
       "success": true,
-      "item_count": 40,
+      "item_count": 35,
       "matched_count": 0,
       "error": ""
     },
@@ -705,7 +749,7 @@
       "source_name": "Taipei Times",
       "country_code": "TW",
       "success": true,
-      "item_count": 51,
+      "item_count": 49,
       "matched_count": 0,
       "error": ""
     },

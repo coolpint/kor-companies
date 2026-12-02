@@ -1,40 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-01T11:54:47.545764+00:00",
+  "last_run_at": "2026-12-02T18:17:43.290750+00:00",
   "seen_articles": {
-    "https://www.thehindubusinessline.com/companies/nexon-geochem-inks-mou-for-rare-earth-permanent-magnet-facility-in-andhra-pradesh/article71586992.ece": {
-      "title": "Nexon Geochem inks MoU for rare earth permanent magnet facility in Andhra Pradesh",
-      "link": "https://www.thehindubusinessline.com/companies/nexon-geochem-inks-mou-for-rare-earth-permanent-magnet-facility-in-andhra-pradesh/article71586992.ece",
-      "source_name": "BusinessLine Companies",
-      "country_code": "IN",
-      "companies": [
-        "Nexon"
-      ],
-      "first_seen_at": "2026-10-15T14:02:13.361522+00:00",
-      "last_seen_at": "2026-10-18T00:44:10.598741+00:00"
-    },
-    "https://www.thehindubusinessline.com/companies/hyundai-plans-four-evs-by-2029-earmarks-62-billion-for-technology-and-rd-in-india/article71583660.ece": {
-      "title": "Hyundai plans four EVs by 2029, earmarks $6.2 billion for technology and R&D in India",
-      "link": "https://www.thehindubusinessline.com/companies/hyundai-plans-four-evs-by-2029-earmarks-62-billion-for-technology-and-rd-in-india/article71583660.ece",
-      "source_name": "BusinessLine Companies",
-      "country_code": "IN",
-      "companies": [
-        "Hyundai Motor"
-      ],
-      "first_seen_at": "2026-10-15T14:02:13.361522+00:00",
-      "last_seen_at": "2026-10-17T12:47:49.708963+00:00"
-    },
-    "https://www.cnbc.com/2026/10/16/bts-concerts-hybe-katseye-cortis.html": {
-      "title": "Hybe shares jump 10% as K-pop sensation BTS' tour lifts earnings hopes",
-      "link": "https://www.cnbc.com/2026/10/16/bts-concerts-hybe-katseye-cortis.html",
-      "source_name": "CNBC World News",
-      "country_code": "US",
-      "companies": [
-        "HYBE"
-      ],
-      "first_seen_at": "2026-10-16T13:50:33.432591+00:00",
-      "last_seen_at": "2026-10-17T12:47:49.708963+00:00"
-    },
     "https://asia.nikkei.com/spotlight/big-in-asia/south-korea-s-cj-cgv-is-putting-motion-back-into-motion-pictures": {
       "title": "South Korea's CJ CGV is putting 'motion' back into motion pictures",
       "link": "https://asia.nikkei.com/spotlight/big-in-asia/south-korea-s-cj-cgv-is-putting-motion-back-into-motion-pictures",
@@ -45,17 +12,6 @@
       ],
       "first_seen_at": "2026-10-17T01:10:36.080691+00:00",
       "last_seen_at": "2026-10-19T16:19:12.201657+00:00"
-    },
-    "https://www.theverge.com/tech/1013025/apple-home-collection-products-lg-schneider-smart-home": {
-      "title": "Why Apple is finally making its own smart home devices",
-      "link": "https://www.theverge.com/tech/1013025/apple-home-collection-products-lg-schneider-smart-home",
-      "source_name": "The Verge",
-      "country_code": "US",
-      "companies": [
-        "LG Electronics"
-      ],
-      "first_seen_at": "2026-10-17T01:10:36.080691+00:00",
-      "last_seen_at": "2026-10-17T12:47:49.708963+00:00"
     },
     "https://www.scmp.com/tech/big-tech/article/3371314/cxmt-forecasts-us198-billion-3-quarters-net-income-pledges-share-buy-back": {
       "title": "CXMT forecasts up to US$19.8 billion in 3 quarters’ net income; pledges share buy-back",
@@ -1077,6 +1033,39 @@
       ],
       "first_seen_at": "2026-12-01T11:54:47.545764+00:00",
       "last_seen_at": "2026-12-01T11:54:47.545764+00:00"
+    },
+    "https://www.channelnewsasia.com/business/hyundai-backed-motional-launches-driverless-robotaxis-uber-in-las-vegas-6599491": {
+      "title": "Hyundai-backed Motional launches driverless robotaxis on Uber in Las Vegas",
+      "link": "https://www.channelnewsasia.com/business/hyundai-backed-motional-launches-driverless-robotaxis-uber-in-las-vegas-6599491",
+      "source_name": "CNA Business",
+      "country_code": "SG",
+      "companies": [
+        "Hyundai Motor"
+      ],
+      "first_seen_at": "2026-12-02T18:17:43.290750+00:00",
+      "last_seen_at": "2026-12-02T18:17:43.290750+00:00"
+    },
+    "https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html": {
+      "title": "Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas",
+      "link": "https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html",
+      "source_name": "The New York Times Business",
+      "country_code": "US",
+      "companies": [
+        "Hyundai Motor"
+      ],
+      "first_seen_at": "2026-12-02T18:17:43.290750+00:00",
+      "last_seen_at": "2026-12-02T18:17:43.290750+00:00"
+    },
+    "https://asia.nikkei.com/business/consumer/south-korea-s-amorepacific-returns-to-japan-luxury-skincare-market": {
+      "title": "South Korea's Amorepacific returns to Japan luxury skincare market",
+      "link": "https://asia.nikkei.com/business/consumer/south-korea-s-amorepacific-returns-to-japan-luxury-skincare-market",
+      "source_name": "Nikkei Asia",
+      "country_code": "JP",
+      "companies": [
+        "Amorepacific"
+      ],
+      "first_seen_at": "2026-12-02T18:17:43.290750+00:00",
+      "last_seen_at": "2026-12-02T18:17:43.290750+00:00"
     }
   }
 }

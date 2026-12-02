@@ -1,33 +1,43 @@
 # 해외 언론 한국 기업 모니터링
 
-- 실행 시각: 2026-12-01 20:54:47 KST
+- 실행 시각: 2026-12-03 03:17:43 KST
 - 활성 소스: 73개
 - 정상 수집: 67개
 - 실패 소스: 6개
-- 매칭 기사: 2건
-- 신규 기사: 2건
+- 매칭 기사: 3건
+- 신규 기사: 3건
 
 ## 신규 기사
 
-### SK Hynix denies report it plans to start building Ohio chip plant this year
-
-- 회사: SK hynix
-- 국가/매체: 싱가포르 / CNA Business
-- 발행 시각: 2026-12-01 18:13 KST
-- 링크: https://www.channelnewsasia.com/business/sk-hynix-denies-report-it-plans-start-building-ohio-chip-plant-year-6595661
-- 매칭 별칭: SK hynix
-- 원문 제목: SK Hynix denies report it plans to start building Ohio chip plant this year
-- 요약: SK hynix 관련 기사다. 기사 제목은 'SK Hynix denies report it plans to start building Ohio chip plant this year'이다. Channel NewsAsia is an English-language news organization based in Singapore. SEOUL, Dec 1 : South Korean chipmaker SK Hynix denied on Tuesday a media report that said it aims to start construction of a DRAM memory chip plant in the US state of Ohio by the end of this year. SK Hynix said in a regulatory filing it has not pursued such a plan, adding that it is considering various measur. Give it a try Click here to return to FAST Tap here to return to FAST FAST SEOUL, Dec 1 : South Korean chipmaker SK Hynix denied on Tuesday a media report that said it aims to start construction of a DRAM memory chip plant in the US state of Ohio by the end of this year SK Hynix said in a regulatory filing it has not pursued such a plan, adding that it is considering various measures to strengthen its memory chip business South Korea's Maeil Business Newspaper on Tuesday reported that SK Hynix aims to begin construction of the proposed Ohio factory before US tax credits for chip manufacturing expire this year Reuters reported in September that SK Hynix was in talks with Intel to build the Korean firm's first memory chip factory in the United States in Ohio, to meet robust demand for AI chips. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.
-
-### Hyundai Motor, Force Motors report positive sales in November
+### Hyundai-backed Motional launches driverless robotaxis on Uber in Las Vegas
 
 - 회사: Hyundai Motor
-- 국가/매체: 인도 / BusinessLine Companies
-- 발행 시각: 2026-12-01 13:32 KST
-- 링크: https://www.thehindubusinessline.com/companies/hyundai-motor-force-motors-report-positive-sales-in-november/article71763800.ece
-- 매칭 별칭: Hyundai Motor, Hyundai
-- 원문 제목: Hyundai Motor, Force Motors report positive sales in November
-- 요약: Hyundai Motor 관련 기사다. 기사 제목은 'Hyundai Motor, Force Motors report positive sales in November'이다. This includes domestic sales of 51,850 units, which has grown by 3% y-o-y, and exports of 18,700 units, which a growth of 13. 3% y-o-y. Hyundai Motor, Force Motors report positive sales in November This includes domestic sales of 51,850 units, which has grown by 3% y-o-y, and exports of 18,700 units, which a growth of 13 com/companies/hyundai-motor-force-motors-report-positive-sales-in-november/article71763800 ece Hyundai Motor India achieved total monthly wholesales (dispatches to dealers) of 70,550 units (domestic + exports) in November, registering 5 | Photo Credit: AMIT DAVE Hyundai Motor India (HMIL) on Tuesday said it achieved total monthly wholesales (dispatches to dealers) of 70,550 units (domestic + exports) in November, registering 5 “Hyundai Motor India Limited continued to witness healthy demand, supported by a strong festive season and momentum extending beyond the festive period as well. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.
+- 국가/매체: 싱가포르 / CNA Business
+- 발행 시각: 2026-12-02 22:04 KST
+- 링크: https://www.channelnewsasia.com/business/hyundai-backed-motional-launches-driverless-robotaxis-uber-in-las-vegas-6599491
+- 매칭 별칭: Hyundai
+- 원문 제목: Hyundai-backed Motional launches driverless robotaxis on Uber in Las Vegas
+- 요약: Hyundai Motor 관련 기사다. 기사 제목은 'Hyundai-backed Motional launches driverless robotaxis on Uber in Las Vegas'이다. Channel NewsAsia is an English-language news organization based in Singapore. Dec 2 : Hyundai-backed Motional began fully driverless commercial taxi rides on Uber's network in Las Vegas on Wednesday, marking the launch of its first robotaxi service without human safety operators. Motional will initially deploy less than a dozen vehicle on the app, with plans to expand in the coming mont. Get bite-sized news via a new cards interface Give it a try Click here to return to FAST Tap here to return to FAST FAST Dec 2 : Hyundai-backed Motional began fully driverless commercial taxi rides on Uber's network in Las Vegas on Wednesday, marking the launch of its first robotaxi service without human safety operators Motional will initially deploy less than a dozen vehicle on the app, with plans to expand in the coming months Scaling the service, however, would depend on the arrival of a next-generation vehicle platform and lower sensor and computing costs. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.
+
+### Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas
+
+- 회사: Hyundai Motor
+- 국가/매체: 미국 / The New York Times Business
+- 발행 시각: 2026-12-02 22:00 KST
+- 링크: https://www.nytimes.com/2026/12/02/business/uber-self-driving-taxi-las-vegas-hyundai.html
+- 매칭 별칭: Hyundai
+- 원문 제목: Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas
+- 요약: Hyundai Motor 관련 기사다. 기사 제목은 'Uber and Hyundai Begin Driverless Taxi Rides in Las Vegas'이다. Autonomous transportation is becoming commonplace, at least in cities that don’t have severe winters like Las Vegas, which will now have three such services. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다. 가능한 경우 본문에서 회사 언급 전후 문맥을 함께 반영했다.
+
+### South Korea's Amorepacific returns to Japan luxury skincare market
+
+- 회사: Amorepacific
+- 국가/매체: 일본 / Nikkei Asia
+- 발행 시각: 2026-12-02 07:35 KST
+- 링크: https://asia.nikkei.com/business/consumer/south-korea-s-amorepacific-returns-to-japan-luxury-skincare-market
+- 매칭 별칭: Amorepacific
+- 원문 제목: South Korea's Amorepacific returns to Japan luxury skincare market
+- 요약: Amorepacific 관련 기사다. 기사 제목은 'South Korea's Amorepacific returns to Japan luxury skincare market'이다. TOKYO -- Amorepacific, South Korea's top cosmetics company, is bringing back its luxury skincare products to Japanese department store shelves next. Success of affordable K-beauty brands opens up opportunities at high end of market. Consumer South Korea's Amorepacific returns to Japan luxury skincare market Success of affordable K-beauty brands opens up opportunities at high end of market Amorepacific opened this pop-up shop at Tokyo's Isetan Shinjuku department store in September and October (Amorepacific) RYOTA NISHIYAMA December 2, 2026 07:35 JST TOKYO -- Amorepacific, South Korea's top cosmetics company, is bringing back its luxury skincare products to Japanese department store shelves next year, counting on greater consumer familiarity with Korean products since its last foray. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.
 
 ## 실패한 소스
 
