@@ -1,30 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-02T18:17:43.290750+00:00",
+  "last_run_at": "2026-12-03T22:09:00.317866+00:00",
   "seen_articles": {
-    "https://asia.nikkei.com/spotlight/big-in-asia/south-korea-s-cj-cgv-is-putting-motion-back-into-motion-pictures": {
-      "title": "South Korea's CJ CGV is putting 'motion' back into motion pictures",
-      "link": "https://asia.nikkei.com/spotlight/big-in-asia/south-korea-s-cj-cgv-is-putting-motion-back-into-motion-pictures",
-      "source_name": "Nikkei Asia",
-      "country_code": "JP",
-      "companies": [
-        "CJ CheilJedang"
-      ],
-      "first_seen_at": "2026-10-17T01:10:36.080691+00:00",
-      "last_seen_at": "2026-10-19T16:19:12.201657+00:00"
-    },
-    "https://www.scmp.com/tech/big-tech/article/3371314/cxmt-forecasts-us198-billion-3-quarters-net-income-pledges-share-buy-back": {
-      "title": "CXMT forecasts up to US$19.8 billion in 3 quarters’ net income; pledges share buy-back",
-      "link": "https://www.scmp.com/tech/big-tech/article/3371314/cxmt-forecasts-us198-billion-3-quarters-net-income-pledges-share-buy-back",
-      "source_name": "South China Morning Post Tech",
-      "country_code": "HK",
-      "companies": [
-        "Samsung Electronics",
-        "SK hynix"
-      ],
-      "first_seen_at": "2026-10-19T00:57:18.688124+00:00",
-      "last_seen_at": "2026-10-19T00:57:18.688124+00:00"
-    },
     "https://www.thehindubusinessline.com/companies/the-pant-project-raises-109-crore-in-series-b-round-led-by-mirae-asset-venture/article71600120.ece": {
       "title": "The Pant Project raises ₹109 crore in Series B round led by Mirae Asset Venture",
       "link": "https://www.thehindubusinessline.com/companies/the-pant-project-raises-109-crore-in-series-b-round-led-by-mirae-asset-venture/article71600120.ece",
@@ -1054,7 +1031,7 @@
         "Hyundai Motor"
       ],
       "first_seen_at": "2026-12-02T18:17:43.290750+00:00",
-      "last_seen_at": "2026-12-02T18:17:43.290750+00:00"
+      "last_seen_at": "2026-12-03T22:09:00.317866+00:00"
     },
     "https://asia.nikkei.com/business/consumer/south-korea-s-amorepacific-returns-to-japan-luxury-skincare-market": {
       "title": "South Korea's Amorepacific returns to Japan luxury skincare market",
@@ -1066,6 +1043,39 @@
       ],
       "first_seen_at": "2026-12-02T18:17:43.290750+00:00",
       "last_seen_at": "2026-12-02T18:17:43.290750+00:00"
+    },
+    "https://www.thehindubusinessline.com/companies/hyundai-clocks-10-million-cumulative-domestic-sales-in-india-bayon-model-marks-milestone/article71772372.ece": {
+      "title": "Hyundai clocks 10 million cumulative domestic sales in India; BAYON model marks milestone",
+      "link": "https://www.thehindubusinessline.com/companies/hyundai-clocks-10-million-cumulative-domestic-sales-in-india-bayon-model-marks-milestone/article71772372.ece",
+      "source_name": "BusinessLine Companies",
+      "country_code": "IN",
+      "companies": [
+        "Hyundai Motor"
+      ],
+      "first_seen_at": "2026-12-03T22:09:00.317866+00:00",
+      "last_seen_at": "2026-12-03T22:09:00.317866+00:00"
+    },
+    "https://asia.nikkei.com/business/automobiles/electric-vehicles/hyundai-motor-opens-new-ev-factory-in-south-korea-amid-slowdown-in-sales": {
+      "title": "Hyundai Motor opens new EV factory in South Korea amid slowdown in sales",
+      "link": "https://asia.nikkei.com/business/automobiles/electric-vehicles/hyundai-motor-opens-new-ev-factory-in-south-korea-amid-slowdown-in-sales",
+      "source_name": "Nikkei Asia",
+      "country_code": "JP",
+      "companies": [
+        "Hyundai Motor"
+      ],
+      "first_seen_at": "2026-12-03T22:09:00.317866+00:00",
+      "last_seen_at": "2026-12-03T22:09:00.317866+00:00"
+    },
+    "https://www.japantimes.co.jp/business/2026/12/03/toyota-hyundai-europe-squeeze": {
+      "title": "Toyota and Hyundai risk getting squeezed by ‘Made in Europe’ rules aimed at China",
+      "link": "https://www.japantimes.co.jp/business/2026/12/03/toyota-hyundai-europe-squeeze",
+      "source_name": "The Japan Times",
+      "country_code": "JP",
+      "companies": [
+        "Hyundai Motor"
+      ],
+      "first_seen_at": "2026-12-03T22:09:00.317866+00:00",
+      "last_seen_at": "2026-12-03T22:09:00.317866+00:00"
     }
   }
 }
