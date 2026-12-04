@@ -1,29 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-03T22:09:00.317866+00:00",
+  "last_run_at": "2026-12-04T11:34:05.552037+00:00",
   "seen_articles": {
-    "https://www.thehindubusinessline.com/companies/the-pant-project-raises-109-crore-in-series-b-round-led-by-mirae-asset-venture/article71600120.ece": {
-      "title": "The Pant Project raises ₹109 crore in Series B round led by Mirae Asset Venture",
-      "link": "https://www.thehindubusinessline.com/companies/the-pant-project-raises-109-crore-in-series-b-round-led-by-mirae-asset-venture/article71600120.ece",
-      "source_name": "BusinessLine Companies",
-      "country_code": "IN",
-      "companies": [
-        "Mirae Asset"
-      ],
-      "first_seen_at": "2026-10-19T00:57:18.688124+00:00",
-      "last_seen_at": "2026-10-20T01:38:28.564446+00:00"
-    },
-    "https://economictimes.indiatimes.com/tech/technology/samsung-to-use-tsmc-technology-for-nvidias-next-generation-memory-chips-report/articleshow/135029867.cms": {
-      "title": "Samsung to use TSMC technology for Nvidia's next-generation memory chips: Report",
-      "link": "https://economictimes.indiatimes.com/tech/technology/samsung-to-use-tsmc-technology-for-nvidias-next-generation-memory-chips-report/articleshow/135029867.cms",
-      "source_name": "The Economic Times Tech",
-      "country_code": "IN",
-      "companies": [
-        "SK hynix"
-      ],
-      "first_seen_at": "2026-10-19T00:57:18.688124+00:00",
-      "last_seen_at": "2026-10-20T01:38:28.564446+00:00"
-    },
     "https://www.straitstimes.com/business/samsung-sk-hynix-upgrading-china-plants-to-make-more-advanced-chips-sources": {
       "title": "Samsung, SK Hynix upgrading China plants to make more advanced chips: Sources",
       "link": "https://www.straitstimes.com/business/samsung-sk-hynix-upgrading-china-plants-to-make-more-advanced-chips-sources",
@@ -1053,7 +1031,7 @@
         "Hyundai Motor"
       ],
       "first_seen_at": "2026-12-03T22:09:00.317866+00:00",
-      "last_seen_at": "2026-12-03T22:09:00.317866+00:00"
+      "last_seen_at": "2026-12-04T11:34:05.552037+00:00"
     },
     "https://asia.nikkei.com/business/automobiles/electric-vehicles/hyundai-motor-opens-new-ev-factory-in-south-korea-amid-slowdown-in-sales": {
       "title": "Hyundai Motor opens new EV factory in South Korea amid slowdown in sales",
@@ -1064,7 +1042,7 @@
         "Hyundai Motor"
       ],
       "first_seen_at": "2026-12-03T22:09:00.317866+00:00",
-      "last_seen_at": "2026-12-03T22:09:00.317866+00:00"
+      "last_seen_at": "2026-12-04T11:34:05.552037+00:00"
     },
     "https://www.japantimes.co.jp/business/2026/12/03/toyota-hyundai-europe-squeeze": {
       "title": "Toyota and Hyundai risk getting squeezed by ‘Made in Europe’ rules aimed at China",
@@ -1076,6 +1054,28 @@
       ],
       "first_seen_at": "2026-12-03T22:09:00.317866+00:00",
       "last_seen_at": "2026-12-03T22:09:00.317866+00:00"
+    },
+    "https://www.thehindubusinessline.com/companies/kia-india-announces-up-to-2-price-hike-across-vehicle-range-from-january-1-2027/article71776365.ece": {
+      "title": "Kia India announces up to 2% price hike across vehicle range from January 1, 2027",
+      "link": "https://www.thehindubusinessline.com/companies/kia-india-announces-up-to-2-price-hike-across-vehicle-range-from-january-1-2027/article71776365.ece",
+      "source_name": "BusinessLine Companies",
+      "country_code": "IN",
+      "companies": [
+        "Kia"
+      ],
+      "first_seen_at": "2026-12-04T11:34:05.552037+00:00",
+      "last_seen_at": "2026-12-04T11:34:05.552037+00:00"
+    },
+    "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories": {
+      "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
+      "link": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
+      "source_name": "MarketWatch Top Stories",
+      "country_code": "US",
+      "companies": [
+        "SK hynix"
+      ],
+      "first_seen_at": "2026-12-04T11:34:05.552037+00:00",
+      "last_seen_at": "2026-12-04T11:34:05.552037+00:00"
     }
   }
 }

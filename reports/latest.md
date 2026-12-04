@@ -1,43 +1,33 @@
 # 해외 언론 한국 기업 모니터링
 
-- 실행 시각: 2026-12-04 07:09:00 KST
+- 실행 시각: 2026-12-04 20:34:05 KST
 - 활성 소스: 73개
 - 정상 수집: 67개
 - 실패 소스: 6개
 - 매칭 기사: 4건
-- 신규 기사: 3건
+- 신규 기사: 2건
 
 ## 신규 기사
 
-### Hyundai clocks 10 million cumulative domestic sales in India; BAYON model marks milestone
+### Kia India announces up to 2% price hike across vehicle range from January 1, 2027
 
-- 회사: Hyundai Motor
+- 회사: Kia
 - 국가/매체: 인도 / BusinessLine Companies
-- 발행 시각: 2026-12-03 18:13 KST
-- 링크: https://www.thehindubusinessline.com/companies/hyundai-clocks-10-million-cumulative-domestic-sales-in-india-bayon-model-marks-milestone/article71772372.ece
-- 매칭 별칭: Hyundai
-- 원문 제목: Hyundai clocks 10 million cumulative domestic sales in India; BAYON model marks milestone
-- 요약: Hyundai Motor 관련 기사다. 기사 제목은 'Hyundai clocks 10 million cumulative domestic sales in India; BAYON model marks milestone'이다. The Hyundai i10 and CRETA emerged as the company's two best-selling nameplates in India since inception, the automaker said. Hyundai clocks 10 million cumulative domestic sales in India; BAYON model marks milestone The Hyundai i10 and CRETA emerged as the company's two best-selling nameplates in India since inception, the automaker said By PTI Updated - December 03, 2026 at 02:43 PM ece Hyundai Motor India Ltd (HMIL) has crossed 10 million cumulative domestic sales since commencing operations in the country 30 years ago, with its BAYON model becoming the milestone vehicle The Hyundai i10 and CRETA emerged as the company's two best-selling nameplates in India since inception, the automaker said in a statement on Thursday He said the automaker's ambition is clear: To enter newer segments, serve more customers and reinforce Hyundai's position as a trusted mobility brand in India, adding that the milestone gives it renewed confidence to pursue its next chapter with greater purpose, pace and resolve The milestone comes as Hyundai looks to expand its manufacturing capabilities and strengthen localisation in India, which remains a key market in its global growth strategy. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.
+- 발행 시각: 2026-12-04 17:34 KST
+- 링크: https://www.thehindubusinessline.com/companies/kia-india-announces-up-to-2-price-hike-across-vehicle-range-from-january-1-2027/article71776365.ece
+- 매칭 별칭: Kia
+- 원문 제목: Kia India announces up to 2% price hike across vehicle range from January 1, 2027
+- 요약: Kia 관련 기사다. 기사 제목은 'Kia India announces up to 2% price hike across vehicle range from January 1, 2027'이다. The price increase is the automaker's second during the current financial year, as Kia India earlier implemented one portfolio-wide price hike which took effect on July 1, 2026. ece Kia India on Friday said it will raise ex-showroom prices across its entire vehicle lineup by up to 2 per cent starting January 1, 2027, citing sustained pressure from rising commodity prices and supply-chain input costs The extent of the price increase will vary across models and variants, with Kia India continuing to focus on delivering strong value propositions across its portfolio Customers planning to purchase a Kia vehicle can avail of the current prices by completing their purchase before the revised prices come into effect on 1 January 2027, the automaker added Kia India currently retails 11 passenger vehicles spanning SUVs (sports utility vehicles), MPVs (multi-purpose vehicles), and electric vehicles In the family MPV space, Kia sells the Carens, the more premium Carens Clavis, and the luxury Carnival. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.
 
-### Hyundai Motor opens new EV factory in South Korea amid slowdown in sales
+### Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor
 
-- 회사: Hyundai Motor
-- 국가/매체: 일본 / Nikkei Asia
-- 발행 시각: 2026-12-03 14:12 KST
-- 링크: https://asia.nikkei.com/business/automobiles/electric-vehicles/hyundai-motor-opens-new-ev-factory-in-south-korea-amid-slowdown-in-sales
-- 매칭 별칭: Hyundai Motor, Hyundai
-- 원문 제목: Hyundai Motor opens new EV factory in South Korea amid slowdown in sales
-- 요약: Hyundai Motor 관련 기사다. 기사 제목은 'Hyundai Motor opens new EV factory in South Korea amid slowdown in sales'이다. SEOUL -- Hyundai Motor officially opened a new electric vehicle factory at its production hub in the southeastern port city of Ulsan on Thursday, acce. Government to provide subsidies for local automakers to counter Chinese rivals. (Hyundai Motor) KIM JAEWON December 3, 2026 14:12 JST SEOUL -- Hyundai Motor officially opened a new electric vehicle factory at its production hub in the southeastern port city of Ulsan on Thursday, accelerating its electrification move despite slowing EV sales. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.
-
-### Toyota and Hyundai risk getting squeezed by ‘Made in Europe’ rules aimed at China
-
-- 회사: Hyundai Motor
-- 국가/매체: 일본 / The Japan Times
-- 발행 시각: 2026-12-03 11:38 KST
-- 링크: https://www.japantimes.co.jp/business/2026/12/03/toyota-hyundai-europe-squeeze/
-- 매칭 별칭: Hyundai
-- 원문 제목: Toyota and Hyundai risk getting squeezed by ‘Made in Europe’ rules aimed at China
-- 요약: Hyundai Motor 관련 기사다. 기사 제목은 'Toyota and Hyundai risk getting squeezed by ‘Made in Europe’ rules aimed at China'이다. A plan by Brussels to protect local industry from Chinese EV imports threatens to hit rival Asian automakers' imports. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다. 가능한 경우 본문에서 회사 언급 전후 문맥을 함께 반영했다.
+- 회사: SK hynix
+- 국가/매체: 미국 / MarketWatch Top Stories
+- 발행 시각: 2026-12-04 17:11 KST
+- 링크: https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories
+- 매칭 별칭: SK hynix
+- 원문 제목: Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor
+- 요약: SK hynix 관련 기사다. 기사 제목은 'Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor'이다. Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다. 가능한 경우 본문에서 회사 언급 전후 문맥을 함께 반영했다.
 
 ## 실패한 소스
 
