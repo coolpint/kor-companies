@@ -1,23 +1,46 @@
 {
-  "run_at": "2026-12-04T11:34:05.552037+00:00",
+  "run_at": "2026-12-05T04:26:18.841910+00:00",
   "summary": {
     "source_count": 73,
     "success_count": 67,
     "failed_count": 6,
     "matched_count": 4,
-    "new_count": 2
+    "new_count": 3
   },
   "new_articles": [
     {
-      "article_key": "https://www.thehindubusinessline.com/companies/kia-india-announces-up-to-2-price-hike-across-vehicle-range-from-january-1-2027/article71776365.ece",
-      "canonical_link": "https://www.thehindubusinessline.com/companies/kia-india-announces-up-to-2-price-hike-across-vehicle-range-from-january-1-2027/article71776365.ece",
-      "link": "https://www.thehindubusinessline.com/companies/kia-india-announces-up-to-2-price-hike-across-vehicle-range-from-january-1-2027/article71776365.ece",
-      "title": "Kia India announces up to 2% price hike across vehicle range from January 1, 2027",
-      "summary": "Kia 관련 기사다. 기사 제목은 'Kia India announces up to 2% price hike across vehicle range from January 1, 2027'이다. The price increase is the automaker's second during the current financial year, as Kia India earlier implemented one portfolio-wide price hike which took effect on July 1, 2026. ece Kia India on Friday said it will raise ex-showroom prices across its entire vehicle lineup by up to 2 per cent starting January 1, 2027, citing sustained pressure from rising commodity prices and supply-chain input costs The extent of the price increase will vary across models and variants, with Kia India continuing to focus on delivering strong value propositions across its portfolio Customers planning to purchase a Kia vehicle can avail of the current prices by completing their purchase before the revised prices come into effect on 1 January 2027, the automaker added Kia India currently retails 11 passenger vehicles spanning SUVs (sports utility vehicles), MPVs (multi-purpose vehicles), and electric vehicles In the family MPV space, Kia sells the Carens, the more premium Carens Clavis, and the luxury Carnival. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
-      "original_title": "Kia India announces up to 2% price hike across vehicle range from January 1, 2027",
-      "original_summary": "The price increase is the automaker's second during the current financial year, as Kia India earlier implemented one portfolio-wide price hike which took effect on July 1, 2026",
-      "company_summary": "Kia 관련 기사다. 기사 제목은 'Kia India announces up to 2% price hike across vehicle range from January 1, 2027'이다. The price increase is the automaker's second during the current financial year, as Kia India earlier implemented one portfolio-wide price hike which took effect on July 1, 2026. ece Kia India on Friday said it will raise ex-showroom prices across its entire vehicle lineup by up to 2 per cent starting January 1, 2027, citing sustained pressure from rising commodity prices and supply-chain input costs The extent of the price increase will vary across models and variants, with Kia India continuing to focus on delivering strong value propositions across its portfolio Customers planning to purchase a Kia vehicle can avail of the current prices by completing their purchase before the revised prices come into effect on 1 January 2027, the automaker added Kia India currently retails 11 passenger vehicles spanning SUVs (sports utility vehicles), MPVs (multi-purpose vehicles), and electric vehicles In the family MPV space, Kia sells the Carens, the more premium Carens Clavis, and the luxury Carnival. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
-      "published_at": "2026-12-04T08:34:56+00:00",
+      "article_key": "https://www.straitstimes.com/world/united-states/sk-hynix-drops-plans-for-us45-billion-chip-factory-in-new-york",
+      "canonical_link": "https://www.straitstimes.com/world/united-states/sk-hynix-drops-plans-for-us45-billion-chip-factory-in-new-york",
+      "link": "https://www.straitstimes.com/world/united-states/sk-hynix-drops-plans-for-us45-billion-chip-factory-in-new-york",
+      "title": "SK Hynix drops plans for US$45 billion chip factory in New York",
+      "summary": "SK hynix 관련 기사다. 기사 제목은 'SK Hynix drops plans for US$45 billion chip factory in New York'이다. Its US subsidiary Solidigm had tied the factory to US approval for exports to China. ” Solidigm said it was “exploring options for building a NAND memory fab at potential locations around the world,” while SK Hynix said in a separate statement that the subsidiary was reviewing various options to expand production capacity SK Hynix had been negotiating in New York as it faced growing pressure from the Trump administration to expand manufacturing in the US In October, SK Hynix also put plans for a US listing of Solidigm on hold, citing market volatility SK Hynix and Samsung Electronics are also bracing for weaker NAND flash prices and intensifying competition from Chinese rival Yangtze Memory Technologies REUTERS More on this topic SK Hynix to spend $1. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "original_title": "SK Hynix drops plans for US$45 billion chip factory in New York",
+      "original_summary": "Its US subsidiary Solidigm had tied the factory to US approval for exports to China.",
+      "company_summary": "SK hynix 관련 기사다. 기사 제목은 'SK Hynix drops plans for US$45 billion chip factory in New York'이다. Its US subsidiary Solidigm had tied the factory to US approval for exports to China. ” Solidigm said it was “exploring options for building a NAND memory fab at potential locations around the world,” while SK Hynix said in a separate statement that the subsidiary was reviewing various options to expand production capacity SK Hynix had been negotiating in New York as it faced growing pressure from the Trump administration to expand manufacturing in the US In October, SK Hynix also put plans for a US listing of Solidigm on hold, citing market volatility SK Hynix and Samsung Electronics are also bracing for weaker NAND flash prices and intensifying competition from Chinese rival Yangtze Memory Technologies REUTERS More on this topic SK Hynix to spend $1. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "published_at": "2026-12-05T00:10:00+00:00",
+      "source_id": "straits_times_world",
+      "source_name": "The Straits Times",
+      "country_code": "SG",
+      "country_name_ko": "싱가포르",
+      "source_language": "en",
+      "matched_companies": [
+        "SK hynix"
+      ],
+      "matched_aliases": [
+        "SK hynix"
+      ],
+      "is_new": true
+    },
+    {
+      "article_key": "https://www.thehindubusinessline.com/companies/kia-india-hikes-prices-by-up-to-2-across-product-lines-effective-january-1/article71777447.ece",
+      "canonical_link": "https://www.thehindubusinessline.com/companies/kia-india-hikes-prices-by-up-to-2-across-product-lines-effective-january-1/article71777447.ece",
+      "link": "https://www.thehindubusinessline.com/companies/kia-india-hikes-prices-by-up-to-2-across-product-lines-effective-january-1/article71777447.ece",
+      "title": "Kia India hikes prices by up to 2% across product lines, effective January 1",
+      "summary": "Kia 관련 기사다. 기사 제목은 'Kia India hikes prices by up to 2% across product lines, effective January 1'이다. Kia India cites pressure from rising commodity prices, supply-chain input costs. ece This is the second price increase by Kia India in the current financial year, after it implemented price hikes from July 1, 2026, across the models | Photo Credit: ANUSHREE FADNAVIS A day after Mahindra & Mahindra (M&M) announced price hikes, Kia India on Friday said they will raise ex-showroom prices by up to 2 per cent effective January 1, across their entire vehicles lineup, due to sustained pressure from rising commodity prices and supply-chain input costs This is the second price increase by Kia India in the current financial year, after it implemented price hikes from July 1, 2026, across the models Kia India has undertaken measures to mitigate the impact of these increases and keep the price revision to a minimum by absorbing a significant portion of the cost escalation internally, while continuing to deliver quality products and a superior ownership experience,” Kia India said Customers planning to purchase a Kia vehicle can avail of the current prices by completing their purchase before the revised prices come into effect from next month, it said. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "original_title": "Kia India hikes prices by up to 2% across product lines, effective January 1",
+      "original_summary": "Kia India cites pressure from rising commodity prices, supply-chain input costs",
+      "company_summary": "Kia 관련 기사다. 기사 제목은 'Kia India hikes prices by up to 2% across product lines, effective January 1'이다. Kia India cites pressure from rising commodity prices, supply-chain input costs. ece This is the second price increase by Kia India in the current financial year, after it implemented price hikes from July 1, 2026, across the models | Photo Credit: ANUSHREE FADNAVIS A day after Mahindra & Mahindra (M&M) announced price hikes, Kia India on Friday said they will raise ex-showroom prices by up to 2 per cent effective January 1, across their entire vehicles lineup, due to sustained pressure from rising commodity prices and supply-chain input costs This is the second price increase by Kia India in the current financial year, after it implemented price hikes from July 1, 2026, across the models Kia India has undertaken measures to mitigate the impact of these increases and keep the price revision to a minimum by absorbing a significant portion of the cost escalation internally, while continuing to deliver quality products and a superior ownership experience,” Kia India said Customers planning to purchase a Kia vehicle can avail of the current prices by completing their purchase before the revised prices come into effect from next month, it said. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "published_at": "2026-12-04T14:06:29+00:00",
       "source_id": "businessline_companies",
       "source_name": "BusinessLine Companies",
       "country_code": "IN",
@@ -32,19 +55,19 @@
       "is_new": true
     },
     {
-      "article_key": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
-      "canonical_link": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
-      "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
-      "summary": "SK hynix 관련 기사다. 기사 제목은 'Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor'이다. Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다. 가능한 경우 본문에서 회사 언급 전후 문맥을 함께 반영했다.",
-      "original_title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
-      "original_summary": "Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled.",
-      "company_summary": "SK hynix 관련 기사다. 기사 제목은 'Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor'이다. Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다. 가능한 경우 본문에서 회사 언급 전후 문맥을 함께 반영했다.",
-      "published_at": "2026-12-04T08:11:00+00:00",
-      "source_id": "marketwatch_topstories",
-      "source_name": "MarketWatch Top Stories",
-      "country_code": "US",
-      "country_name_ko": "미국",
+      "article_key": "https://www.channelnewsasia.com/business/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-6605271",
+      "canonical_link": "https://www.channelnewsasia.com/business/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-6605271",
+      "link": "https://www.channelnewsasia.com/business/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-6605271",
+      "title": "SK Hynix drops $45 billion NAND factory plan in upstate New York- sources",
+      "summary": "SK hynix 관련 기사다. 기사 제목은 'SK Hynix drops $45 billion NAND factory plan in upstate New York- sources'이다. Channel NewsAsia is an English-language news organization based in Singapore. SEOUL/NEW YORK, Dec 4 : Chipmaker SK Hynix's US subsidiary Solidigm has dropped a plan to build a NAND flash memory chip factory in upstate New York, the United States, two people familiar with the matter told Reuters on Friday. A spokesperson for New York Governor Kathy Hochul confirmed the withdrawal, saying,. Give it a try Click here to return to FAST Tap here to return to FAST FAST SEOUL/NEW YORK, Dec 4 : Chipmaker SK Hynix's US subsidiary Solidigm has dropped a plan to build a NAND flash memory chip factory in upstate New York, the United States, two people familiar with the matter told Reuters on Friday A spokesperson for New York Governor Kathy Hochul confirmed the withdrawal, saying, \"While we are disappointed that Solidigm will not pursue New York State to expand its operations, we respect the company's decision \" \"It is unfortunate the Trump administration could not clear a path to support this investment and the thousands of good paying jobs that would follow,\" the spokesperson said in a statement to Reuters SK Hynix was not immediately available for comments. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "original_title": "SK Hynix drops $45 billion NAND factory plan in upstate New York- sources",
+      "original_summary": "",
+      "company_summary": "SK hynix 관련 기사다. 기사 제목은 'SK Hynix drops $45 billion NAND factory plan in upstate New York- sources'이다. Channel NewsAsia is an English-language news organization based in Singapore. SEOUL/NEW YORK, Dec 4 : Chipmaker SK Hynix's US subsidiary Solidigm has dropped a plan to build a NAND flash memory chip factory in upstate New York, the United States, two people familiar with the matter told Reuters on Friday. A spokesperson for New York Governor Kathy Hochul confirmed the withdrawal, saying,. Give it a try Click here to return to FAST Tap here to return to FAST FAST SEOUL/NEW YORK, Dec 4 : Chipmaker SK Hynix's US subsidiary Solidigm has dropped a plan to build a NAND flash memory chip factory in upstate New York, the United States, two people familiar with the matter told Reuters on Friday A spokesperson for New York Governor Kathy Hochul confirmed the withdrawal, saying, \"While we are disappointed that Solidigm will not pursue New York State to expand its operations, we respect the company's decision \" \"It is unfortunate the Trump administration could not clear a path to support this investment and the thousands of good paying jobs that would follow,\" the spokesperson said in a statement to Reuters SK Hynix was not immediately available for comments. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "published_at": "2026-12-04T13:04:03+00:00",
+      "source_id": "cna_business",
+      "source_name": "CNA Business",
+      "country_code": "SG",
+      "country_name_ko": "싱가포르",
       "source_language": "en",
       "matched_companies": [
         "SK hynix"
@@ -57,6 +80,75 @@
   ],
   "matched_articles": [
     {
+      "article_key": "https://www.straitstimes.com/world/united-states/sk-hynix-drops-plans-for-us45-billion-chip-factory-in-new-york",
+      "canonical_link": "https://www.straitstimes.com/world/united-states/sk-hynix-drops-plans-for-us45-billion-chip-factory-in-new-york",
+      "link": "https://www.straitstimes.com/world/united-states/sk-hynix-drops-plans-for-us45-billion-chip-factory-in-new-york",
+      "title": "SK Hynix drops plans for US$45 billion chip factory in New York",
+      "summary": "SK hynix 관련 기사다. 기사 제목은 'SK Hynix drops plans for US$45 billion chip factory in New York'이다. Its US subsidiary Solidigm had tied the factory to US approval for exports to China. ” Solidigm said it was “exploring options for building a NAND memory fab at potential locations around the world,” while SK Hynix said in a separate statement that the subsidiary was reviewing various options to expand production capacity SK Hynix had been negotiating in New York as it faced growing pressure from the Trump administration to expand manufacturing in the US In October, SK Hynix also put plans for a US listing of Solidigm on hold, citing market volatility SK Hynix and Samsung Electronics are also bracing for weaker NAND flash prices and intensifying competition from Chinese rival Yangtze Memory Technologies REUTERS More on this topic SK Hynix to spend $1. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "original_title": "SK Hynix drops plans for US$45 billion chip factory in New York",
+      "original_summary": "Its US subsidiary Solidigm had tied the factory to US approval for exports to China.",
+      "company_summary": "SK hynix 관련 기사다. 기사 제목은 'SK Hynix drops plans for US$45 billion chip factory in New York'이다. Its US subsidiary Solidigm had tied the factory to US approval for exports to China. ” Solidigm said it was “exploring options for building a NAND memory fab at potential locations around the world,” while SK Hynix said in a separate statement that the subsidiary was reviewing various options to expand production capacity SK Hynix had been negotiating in New York as it faced growing pressure from the Trump administration to expand manufacturing in the US In October, SK Hynix also put plans for a US listing of Solidigm on hold, citing market volatility SK Hynix and Samsung Electronics are also bracing for weaker NAND flash prices and intensifying competition from Chinese rival Yangtze Memory Technologies REUTERS More on this topic SK Hynix to spend $1. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "published_at": "2026-12-05T00:10:00+00:00",
+      "source_id": "straits_times_world",
+      "source_name": "The Straits Times",
+      "country_code": "SG",
+      "country_name_ko": "싱가포르",
+      "source_language": "en",
+      "matched_companies": [
+        "SK hynix"
+      ],
+      "matched_aliases": [
+        "SK hynix"
+      ],
+      "is_new": true
+    },
+    {
+      "article_key": "https://www.thehindubusinessline.com/companies/kia-india-hikes-prices-by-up-to-2-across-product-lines-effective-january-1/article71777447.ece",
+      "canonical_link": "https://www.thehindubusinessline.com/companies/kia-india-hikes-prices-by-up-to-2-across-product-lines-effective-january-1/article71777447.ece",
+      "link": "https://www.thehindubusinessline.com/companies/kia-india-hikes-prices-by-up-to-2-across-product-lines-effective-january-1/article71777447.ece",
+      "title": "Kia India hikes prices by up to 2% across product lines, effective January 1",
+      "summary": "Kia 관련 기사다. 기사 제목은 'Kia India hikes prices by up to 2% across product lines, effective January 1'이다. Kia India cites pressure from rising commodity prices, supply-chain input costs. ece This is the second price increase by Kia India in the current financial year, after it implemented price hikes from July 1, 2026, across the models | Photo Credit: ANUSHREE FADNAVIS A day after Mahindra & Mahindra (M&M) announced price hikes, Kia India on Friday said they will raise ex-showroom prices by up to 2 per cent effective January 1, across their entire vehicles lineup, due to sustained pressure from rising commodity prices and supply-chain input costs This is the second price increase by Kia India in the current financial year, after it implemented price hikes from July 1, 2026, across the models Kia India has undertaken measures to mitigate the impact of these increases and keep the price revision to a minimum by absorbing a significant portion of the cost escalation internally, while continuing to deliver quality products and a superior ownership experience,” Kia India said Customers planning to purchase a Kia vehicle can avail of the current prices by completing their purchase before the revised prices come into effect from next month, it said. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "original_title": "Kia India hikes prices by up to 2% across product lines, effective January 1",
+      "original_summary": "Kia India cites pressure from rising commodity prices, supply-chain input costs",
+      "company_summary": "Kia 관련 기사다. 기사 제목은 'Kia India hikes prices by up to 2% across product lines, effective January 1'이다. Kia India cites pressure from rising commodity prices, supply-chain input costs. ece This is the second price increase by Kia India in the current financial year, after it implemented price hikes from July 1, 2026, across the models | Photo Credit: ANUSHREE FADNAVIS A day after Mahindra & Mahindra (M&M) announced price hikes, Kia India on Friday said they will raise ex-showroom prices by up to 2 per cent effective January 1, across their entire vehicles lineup, due to sustained pressure from rising commodity prices and supply-chain input costs This is the second price increase by Kia India in the current financial year, after it implemented price hikes from July 1, 2026, across the models Kia India has undertaken measures to mitigate the impact of these increases and keep the price revision to a minimum by absorbing a significant portion of the cost escalation internally, while continuing to deliver quality products and a superior ownership experience,” Kia India said Customers planning to purchase a Kia vehicle can avail of the current prices by completing their purchase before the revised prices come into effect from next month, it said. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "published_at": "2026-12-04T14:06:29+00:00",
+      "source_id": "businessline_companies",
+      "source_name": "BusinessLine Companies",
+      "country_code": "IN",
+      "country_name_ko": "인도",
+      "source_language": "en",
+      "matched_companies": [
+        "Kia"
+      ],
+      "matched_aliases": [
+        "Kia"
+      ],
+      "is_new": true
+    },
+    {
+      "article_key": "https://www.channelnewsasia.com/business/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-6605271",
+      "canonical_link": "https://www.channelnewsasia.com/business/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-6605271",
+      "link": "https://www.channelnewsasia.com/business/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-6605271",
+      "title": "SK Hynix drops $45 billion NAND factory plan in upstate New York- sources",
+      "summary": "SK hynix 관련 기사다. 기사 제목은 'SK Hynix drops $45 billion NAND factory plan in upstate New York- sources'이다. Channel NewsAsia is an English-language news organization based in Singapore. SEOUL/NEW YORK, Dec 4 : Chipmaker SK Hynix's US subsidiary Solidigm has dropped a plan to build a NAND flash memory chip factory in upstate New York, the United States, two people familiar with the matter told Reuters on Friday. A spokesperson for New York Governor Kathy Hochul confirmed the withdrawal, saying,. Give it a try Click here to return to FAST Tap here to return to FAST FAST SEOUL/NEW YORK, Dec 4 : Chipmaker SK Hynix's US subsidiary Solidigm has dropped a plan to build a NAND flash memory chip factory in upstate New York, the United States, two people familiar with the matter told Reuters on Friday A spokesperson for New York Governor Kathy Hochul confirmed the withdrawal, saying, \"While we are disappointed that Solidigm will not pursue New York State to expand its operations, we respect the company's decision \" \"It is unfortunate the Trump administration could not clear a path to support this investment and the thousands of good paying jobs that would follow,\" the spokesperson said in a statement to Reuters SK Hynix was not immediately available for comments. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "original_title": "SK Hynix drops $45 billion NAND factory plan in upstate New York- sources",
+      "original_summary": "",
+      "company_summary": "SK hynix 관련 기사다. 기사 제목은 'SK Hynix drops $45 billion NAND factory plan in upstate New York- sources'이다. Channel NewsAsia is an English-language news organization based in Singapore. SEOUL/NEW YORK, Dec 4 : Chipmaker SK Hynix's US subsidiary Solidigm has dropped a plan to build a NAND flash memory chip factory in upstate New York, the United States, two people familiar with the matter told Reuters on Friday. A spokesperson for New York Governor Kathy Hochul confirmed the withdrawal, saying,. Give it a try Click here to return to FAST Tap here to return to FAST FAST SEOUL/NEW YORK, Dec 4 : Chipmaker SK Hynix's US subsidiary Solidigm has dropped a plan to build a NAND flash memory chip factory in upstate New York, the United States, two people familiar with the matter told Reuters on Friday A spokesperson for New York Governor Kathy Hochul confirmed the withdrawal, saying, \"While we are disappointed that Solidigm will not pursue New York State to expand its operations, we respect the company's decision \" \"It is unfortunate the Trump administration could not clear a path to support this investment and the thousands of good paying jobs that would follow,\" the spokesperson said in a statement to Reuters SK Hynix was not immediately available for comments. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "published_at": "2026-12-04T13:04:03+00:00",
+      "source_id": "cna_business",
+      "source_name": "CNA Business",
+      "country_code": "SG",
+      "country_name_ko": "싱가포르",
+      "source_language": "en",
+      "matched_companies": [
+        "SK hynix"
+      ],
+      "matched_aliases": [
+        "SK hynix"
+      ],
+      "is_new": true
+    },
+    {
       "article_key": "https://www.thehindubusinessline.com/companies/kia-india-announces-up-to-2-price-hike-across-vehicle-range-from-january-1-2027/article71776365.ece",
       "canonical_link": "https://www.thehindubusinessline.com/companies/kia-india-announces-up-to-2-price-hike-across-vehicle-range-from-january-1-2027/article71776365.ece",
       "link": "https://www.thehindubusinessline.com/companies/kia-india-announces-up-to-2-price-hike-across-vehicle-range-from-january-1-2027/article71776365.ece",
@@ -76,76 +168,6 @@
       ],
       "matched_aliases": [
         "Kia"
-      ],
-      "is_new": true
-    },
-    {
-      "article_key": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
-      "canonical_link": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
-      "link": "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories",
-      "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
-      "summary": "SK hynix 관련 기사다. 기사 제목은 'Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor'이다. Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다. 가능한 경우 본문에서 회사 언급 전후 문맥을 함께 반영했다.",
-      "original_title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
-      "original_summary": "Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled.",
-      "company_summary": "SK hynix 관련 기사다. 기사 제목은 'Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor'이다. Stephen Yiu is still betting on AI infrastructure stocks in his Blue Whale Growth Fund, even as the market and investors have wobbled. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다. 가능한 경우 본문에서 회사 언급 전후 문맥을 함께 반영했다.",
-      "published_at": "2026-12-04T08:11:00+00:00",
-      "source_id": "marketwatch_topstories",
-      "source_name": "MarketWatch Top Stories",
-      "country_code": "US",
-      "country_name_ko": "미국",
-      "source_language": "en",
-      "matched_companies": [
-        "SK hynix"
-      ],
-      "matched_aliases": [
-        "SK hynix"
-      ],
-      "is_new": true
-    },
-    {
-      "article_key": "https://www.thehindubusinessline.com/companies/hyundai-clocks-10-million-cumulative-domestic-sales-in-india-bayon-model-marks-milestone/article71772372.ece",
-      "canonical_link": "https://www.thehindubusinessline.com/companies/hyundai-clocks-10-million-cumulative-domestic-sales-in-india-bayon-model-marks-milestone/article71772372.ece",
-      "link": "https://www.thehindubusinessline.com/companies/hyundai-clocks-10-million-cumulative-domestic-sales-in-india-bayon-model-marks-milestone/article71772372.ece",
-      "title": "Hyundai clocks 10 million cumulative domestic sales in India; BAYON model marks milestone",
-      "summary": "Hyundai Motor 관련 기사다. 기사 제목은 'Hyundai clocks 10 million cumulative domestic sales in India; BAYON model marks milestone'이다. The Hyundai i10 and CRETA emerged as the company's two best-selling nameplates in India since inception, the automaker said. Hyundai clocks 10 million cumulative domestic sales in India; BAYON model marks milestone The Hyundai i10 and CRETA emerged as the company's two best-selling nameplates in India since inception, the automaker said By PTI Updated - December 03, 2026 at 02:43 PM ece Hyundai Motor India Ltd (HMIL) has crossed 10 million cumulative domestic sales since commencing operations in the country 30 years ago, with its BAYON model becoming the milestone vehicle The Hyundai i10 and CRETA emerged as the company's two best-selling nameplates in India since inception, the automaker said in a statement on Thursday He said the automaker's ambition is clear: To enter newer segments, serve more customers and reinforce Hyundai's position as a trusted mobility brand in India, adding that the milestone gives it renewed confidence to pursue its next chapter with greater purpose, pace and resolve The milestone comes as Hyundai looks to expand its manufacturing capabilities and strengthen localisation in India, which remains a key market in its global growth strategy. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
-      "original_title": "Hyundai clocks 10 million cumulative domestic sales in India; BAYON model marks milestone",
-      "original_summary": "The Hyundai i10 and CRETA emerged as the company's two best-selling nameplates in India since inception, the automaker said",
-      "company_summary": "Hyundai Motor 관련 기사다. 기사 제목은 'Hyundai clocks 10 million cumulative domestic sales in India; BAYON model marks milestone'이다. The Hyundai i10 and CRETA emerged as the company's two best-selling nameplates in India since inception, the automaker said. Hyundai clocks 10 million cumulative domestic sales in India; BAYON model marks milestone The Hyundai i10 and CRETA emerged as the company's two best-selling nameplates in India since inception, the automaker said By PTI Updated - December 03, 2026 at 02:43 PM ece Hyundai Motor India Ltd (HMIL) has crossed 10 million cumulative domestic sales since commencing operations in the country 30 years ago, with its BAYON model becoming the milestone vehicle The Hyundai i10 and CRETA emerged as the company's two best-selling nameplates in India since inception, the automaker said in a statement on Thursday He said the automaker's ambition is clear: To enter newer segments, serve more customers and reinforce Hyundai's position as a trusted mobility brand in India, adding that the milestone gives it renewed confidence to pursue its next chapter with greater purpose, pace and resolve The milestone comes as Hyundai looks to expand its manufacturing capabilities and strengthen localisation in India, which remains a key market in its global growth strategy. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
-      "published_at": "2026-12-03T09:13:15+00:00",
-      "source_id": "businessline_companies",
-      "source_name": "BusinessLine Companies",
-      "country_code": "IN",
-      "country_name_ko": "인도",
-      "source_language": "en",
-      "matched_companies": [
-        "Hyundai Motor"
-      ],
-      "matched_aliases": [
-        "Hyundai"
-      ],
-      "is_new": false
-    },
-    {
-      "article_key": "https://asia.nikkei.com/business/automobiles/electric-vehicles/hyundai-motor-opens-new-ev-factory-in-south-korea-amid-slowdown-in-sales",
-      "canonical_link": "https://asia.nikkei.com/business/automobiles/electric-vehicles/hyundai-motor-opens-new-ev-factory-in-south-korea-amid-slowdown-in-sales",
-      "link": "https://asia.nikkei.com/business/automobiles/electric-vehicles/hyundai-motor-opens-new-ev-factory-in-south-korea-amid-slowdown-in-sales",
-      "title": "Hyundai Motor opens new EV factory in South Korea amid slowdown in sales",
-      "summary": "Hyundai Motor 관련 기사다. 기사 제목은 'Hyundai Motor opens new EV factory in South Korea amid slowdown in sales'이다. SEOUL -- Hyundai Motor officially opened a new electric vehicle factory at its production hub in the southeastern port city of Ulsan on Thursday, acce. Government to provide subsidies for local automakers to counter Chinese rivals. (Hyundai Motor) KIM JAEWON December 3, 2026 14:12 JST SEOUL -- Hyundai Motor officially opened a new electric vehicle factory at its production hub in the southeastern port city of Ulsan on Thursday, accelerating its electrification move despite slowing EV sales. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
-      "original_title": "Hyundai Motor opens new EV factory in South Korea amid slowdown in sales",
-      "original_summary": "",
-      "company_summary": "Hyundai Motor 관련 기사다. 기사 제목은 'Hyundai Motor opens new EV factory in South Korea amid slowdown in sales'이다. SEOUL -- Hyundai Motor officially opened a new electric vehicle factory at its production hub in the southeastern port city of Ulsan on Thursday, acce. Government to provide subsidies for local automakers to counter Chinese rivals. (Hyundai Motor) KIM JAEWON December 3, 2026 14:12 JST SEOUL -- Hyundai Motor officially opened a new electric vehicle factory at its production hub in the southeastern port city of Ulsan on Thursday, accelerating its electrification move despite slowing EV sales. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
-      "published_at": "2026-12-03T05:12:43+00:00",
-      "source_id": "nikkei_asia",
-      "source_name": "Nikkei Asia",
-      "country_code": "JP",
-      "country_name_ko": "일본",
-      "source_language": "en",
-      "matched_companies": [
-        "Hyundai Motor"
-      ],
-      "matched_aliases": [
-        "Hyundai Motor",
-        "Hyundai"
       ],
       "is_new": false
     }
@@ -165,7 +187,7 @@
       "source_name": "The New York Times Technology",
       "country_code": "US",
       "success": true,
-      "item_count": 32,
+      "item_count": 35,
       "matched_count": 0,
       "error": ""
     },
@@ -175,7 +197,7 @@
       "country_code": "US",
       "success": true,
       "item_count": 10,
-      "matched_count": 1,
+      "matched_count": 0,
       "error": ""
     },
     {
@@ -265,7 +287,7 @@
       "country_code": "JP",
       "success": true,
       "item_count": 50,
-      "matched_count": 1,
+      "matched_count": 0,
       "error": ""
     },
     {
@@ -363,7 +385,7 @@
       "source_name": "Deutsche Welle World",
       "country_code": "DE",
       "success": true,
-      "item_count": 12,
+      "item_count": 13,
       "matched_count": 0,
       "error": ""
     },
@@ -381,7 +403,7 @@
       "source_name": "tagesschau Wirtschaft",
       "country_code": "DE",
       "success": true,
-      "item_count": 31,
+      "item_count": 36,
       "matched_count": 0,
       "error": ""
     },
@@ -408,7 +430,7 @@
       "source_name": "BBC Business",
       "country_code": "GB",
       "success": true,
-      "item_count": 52,
+      "item_count": 54,
       "matched_count": 0,
       "error": ""
     },
@@ -417,7 +439,7 @@
       "source_name": "BBC World",
       "country_code": "GB",
       "success": true,
-      "item_count": 38,
+      "item_count": 37,
       "matched_count": 0,
       "error": ""
     },
@@ -679,7 +701,7 @@
       "country_code": "SG",
       "success": true,
       "item_count": 20,
-      "matched_count": 0,
+      "matched_count": 1,
       "error": ""
     },
     {
@@ -705,7 +727,7 @@
       "source_name": "The Straits Times Business",
       "country_code": "SG",
       "success": true,
-      "item_count": 39,
+      "item_count": 36,
       "matched_count": 0,
       "error": ""
     },
@@ -715,7 +737,7 @@
       "country_code": "SG",
       "success": true,
       "item_count": 50,
-      "matched_count": 0,
+      "matched_count": 1,
       "error": ""
     },
     {

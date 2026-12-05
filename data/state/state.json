@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-04T11:34:05.552037+00:00",
+  "last_run_at": "2026-12-05T04:26:18.841910+00:00",
   "seen_articles": {
     "https://www.straitstimes.com/business/samsung-sk-hynix-upgrading-china-plants-to-make-more-advanced-chips-sources": {
       "title": "Samsung, SK Hynix upgrading China plants to make more advanced chips: Sources",
@@ -1064,7 +1064,7 @@
         "Kia"
       ],
       "first_seen_at": "2026-12-04T11:34:05.552037+00:00",
-      "last_seen_at": "2026-12-04T11:34:05.552037+00:00"
+      "last_seen_at": "2026-12-05T04:26:18.841910+00:00"
     },
     "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories": {
       "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
@@ -1076,6 +1076,39 @@
       ],
       "first_seen_at": "2026-12-04T11:34:05.552037+00:00",
       "last_seen_at": "2026-12-04T11:34:05.552037+00:00"
+    },
+    "https://www.straitstimes.com/world/united-states/sk-hynix-drops-plans-for-us45-billion-chip-factory-in-new-york": {
+      "title": "SK Hynix drops plans for US$45 billion chip factory in New York",
+      "link": "https://www.straitstimes.com/world/united-states/sk-hynix-drops-plans-for-us45-billion-chip-factory-in-new-york",
+      "source_name": "The Straits Times",
+      "country_code": "SG",
+      "companies": [
+        "SK hynix"
+      ],
+      "first_seen_at": "2026-12-05T04:26:18.841910+00:00",
+      "last_seen_at": "2026-12-05T04:26:18.841910+00:00"
+    },
+    "https://www.thehindubusinessline.com/companies/kia-india-hikes-prices-by-up-to-2-across-product-lines-effective-january-1/article71777447.ece": {
+      "title": "Kia India hikes prices by up to 2% across product lines, effective January 1",
+      "link": "https://www.thehindubusinessline.com/companies/kia-india-hikes-prices-by-up-to-2-across-product-lines-effective-january-1/article71777447.ece",
+      "source_name": "BusinessLine Companies",
+      "country_code": "IN",
+      "companies": [
+        "Kia"
+      ],
+      "first_seen_at": "2026-12-05T04:26:18.841910+00:00",
+      "last_seen_at": "2026-12-05T04:26:18.841910+00:00"
+    },
+    "https://www.channelnewsasia.com/business/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-6605271": {
+      "title": "SK Hynix drops $45 billion NAND factory plan in upstate New York- sources",
+      "link": "https://www.channelnewsasia.com/business/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-6605271",
+      "source_name": "CNA Business",
+      "country_code": "SG",
+      "companies": [
+        "SK hynix"
+      ],
+      "first_seen_at": "2026-12-05T04:26:18.841910+00:00",
+      "last_seen_at": "2026-12-05T04:26:18.841910+00:00"
     }
   }
 }
