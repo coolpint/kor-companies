@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-05T04:26:18.841910+00:00",
+  "last_run_at": "2026-12-05T18:07:53.373854+00:00",
   "seen_articles": {
     "https://www.straitstimes.com/business/samsung-sk-hynix-upgrading-china-plants-to-make-more-advanced-chips-sources": {
       "title": "Samsung, SK Hynix upgrading China plants to make more advanced chips: Sources",
@@ -1064,7 +1064,7 @@
         "Kia"
       ],
       "first_seen_at": "2026-12-04T11:34:05.552037+00:00",
-      "last_seen_at": "2026-12-05T04:26:18.841910+00:00"
+      "last_seen_at": "2026-12-05T18:07:53.373854+00:00"
     },
     "https://www.marketwatch.com/story/nvidias-stock-is-attractive-and-sk-hynix-isnt-headed-for-the-collapse-markets-are-pricing-in-says-early-ai-investor-ad22a31e?mod=mw_rss_topstories": {
       "title": "Nvidia’s stock is ‘attractive,’ and SK Hynix isn’t headed for the collapse markets are pricing in, says early AI investor",
@@ -1086,7 +1086,7 @@
         "SK hynix"
       ],
       "first_seen_at": "2026-12-05T04:26:18.841910+00:00",
-      "last_seen_at": "2026-12-05T04:26:18.841910+00:00"
+      "last_seen_at": "2026-12-05T18:07:53.373854+00:00"
     },
     "https://www.thehindubusinessline.com/companies/kia-india-hikes-prices-by-up-to-2-across-product-lines-effective-january-1/article71777447.ece": {
       "title": "Kia India hikes prices by up to 2% across product lines, effective January 1",
@@ -1097,7 +1097,7 @@
         "Kia"
       ],
       "first_seen_at": "2026-12-05T04:26:18.841910+00:00",
-      "last_seen_at": "2026-12-05T04:26:18.841910+00:00"
+      "last_seen_at": "2026-12-05T18:07:53.373854+00:00"
     },
     "https://www.channelnewsasia.com/business/sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-6605271": {
       "title": "SK Hynix drops $45 billion NAND factory plan in upstate New York- sources",
@@ -1108,7 +1108,18 @@
         "SK hynix"
       ],
       "first_seen_at": "2026-12-05T04:26:18.841910+00:00",
-      "last_seen_at": "2026-12-05T04:26:18.841910+00:00"
+      "last_seen_at": "2026-12-05T18:07:53.373854+00:00"
+    },
+    "https://e.vnexpress.net/photo/companies/hundreds-of-cars-and-motorbikes-await-test-drivers-at-vietnams-largest-auto-show-5152709.html": {
+      "title": "Hundreds of cars and motorbikes await test drivers at Vietnam's largest auto show",
+      "link": "https://e.vnexpress.net/photo/companies/hundreds-of-cars-and-motorbikes-await-test-drivers-at-vietnams-largest-auto-show-5152709.html",
+      "source_name": "VnExpress Business",
+      "country_code": "VN",
+      "companies": [
+        "Hyundai Motor"
+      ],
+      "first_seen_at": "2026-12-05T18:07:53.373854+00:00",
+      "last_seen_at": "2026-12-05T18:07:53.373854+00:00"
     }
   }
 }
