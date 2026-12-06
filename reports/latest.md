@@ -1,23 +1,23 @@
 # 해외 언론 한국 기업 모니터링
 
-- 실행 시각: 2026-12-06 12:59:59 KST
+- 실행 시각: 2026-12-07 02:58:05 KST
 - 활성 소스: 73개
 - 정상 수집: 67개
 - 실패 소스: 6개
-- 매칭 기사: 2건
+- 매칭 기사: 3건
 - 신규 기사: 1건
 
 ## 신규 기사
 
-### South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders
+### Chipmakers seek to reduce dependence on Nvidia
 
-- 회사: Coupang
-- 국가/매체: 일본 / Nikkei Asia
-- 발행 시각: 2026-12-06 08:14 KST
-- 링크: https://asia.nikkei.com/business/retail/south-korea-s-coupang-rushes-to-gain-on-taiwan-s-e-commerce-leaders
-- 매칭 별칭: Coupang
-- 원문 제목: South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders
-- 요약: Coupang 관련 기사다. 기사 제목은 'South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders'이다. TOKYO -- South Korean e-commerce giant Coupang is rapidly expanding its presence in Taiwan's online shopping market. As consumers increasingly buy food. Paid memberships more than double as everyday shopping shifts further online. Retail South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders Paid memberships more than double as everyday shopping shifts further online Coupang's website in Taiwan advertises a Nov 11 Singles' Day shopping fair, offering products for 1 New Taiwan dollar (3 cents) (Photo by Ryosuke Eguchi) Nikkei staff writers December 6, 2026 08:14 JST TOKYO -- South Korean e-commerce giant Coupang is rapidly expanding its presence in Taiwan's online shopping market. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.
+- 회사: SK hynix
+- 국가/매체: 영국 / Financial Times Companies
+- 발행 시각: 2026-12-06 14:00 KST
+- 링크: https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1
+- 매칭 별칭: SK hynix
+- 원문 제목: Chipmakers seek to reduce dependence on Nvidia
+- 요약: SK hynix 관련 기사다. 기사 제목은 'Chipmakers seek to reduce dependence on Nvidia'이다. SK Hynix and TSMC rely on Jensen Huang’s company for nearly a fifth of their revenues. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다. 가능한 경우 본문에서 회사 언급 전후 문맥을 함께 반영했다.
 
 ## 실패한 소스
 

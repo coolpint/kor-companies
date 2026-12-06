@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-06T03:59:59.311766+00:00",
+  "last_run_at": "2026-12-06T17:58:05.359287+00:00",
   "seen_articles": {
-    "https://www.straitstimes.com/business/samsung-sk-hynix-upgrading-china-plants-to-make-more-advanced-chips-sources": {
-      "title": "Samsung, SK Hynix upgrading China plants to make more advanced chips: Sources",
-      "link": "https://www.straitstimes.com/business/samsung-sk-hynix-upgrading-china-plants-to-make-more-advanced-chips-sources",
-      "source_name": "The Straits Times",
-      "country_code": "SG",
-      "companies": [
-        "SK hynix"
-      ],
-      "first_seen_at": "2026-10-21T14:23:54.742079+00:00",
-      "last_seen_at": "2026-10-22T14:25:29.592058+00:00"
-    },
     "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/indias-copper-demand-rises-12-to-2100-kt-in-fy26/articleshow/135114656.cms": {
       "title": "India's copper demand rises 12% to 2,100 KT in FY26",
       "link": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/indias-copper-demand-rises-12-to-2100-kt-in-fy26/articleshow/135114656.cms",
@@ -1119,7 +1108,7 @@
         "Hyundai Motor"
       ],
       "first_seen_at": "2026-12-05T18:07:53.373854+00:00",
-      "last_seen_at": "2026-12-06T03:59:59.311766+00:00"
+      "last_seen_at": "2026-12-06T17:58:05.359287+00:00"
     },
     "https://asia.nikkei.com/business/retail/south-korea-s-coupang-rushes-to-gain-on-taiwan-s-e-commerce-leaders": {
       "title": "South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders",
@@ -1130,7 +1119,18 @@
         "Coupang"
       ],
       "first_seen_at": "2026-12-06T03:59:59.311766+00:00",
-      "last_seen_at": "2026-12-06T03:59:59.311766+00:00"
+      "last_seen_at": "2026-12-06T17:58:05.359287+00:00"
+    },
+    "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1": {
+      "title": "Chipmakers seek to reduce dependence on Nvidia",
+      "link": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
+      "source_name": "Financial Times Companies",
+      "country_code": "GB",
+      "companies": [
+        "SK hynix"
+      ],
+      "first_seen_at": "2026-12-06T17:58:05.359287+00:00",
+      "last_seen_at": "2026-12-06T17:58:05.359287+00:00"
     }
   }
 }

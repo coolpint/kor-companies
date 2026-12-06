@@ -1,39 +1,62 @@
 {
-  "run_at": "2026-12-06T03:59:59.311766+00:00",
+  "run_at": "2026-12-06T17:58:05.359287+00:00",
   "summary": {
     "source_count": 73,
     "success_count": 67,
     "failed_count": 6,
-    "matched_count": 2,
+    "matched_count": 3,
     "new_count": 1
   },
   "new_articles": [
     {
-      "article_key": "https://asia.nikkei.com/business/retail/south-korea-s-coupang-rushes-to-gain-on-taiwan-s-e-commerce-leaders",
-      "canonical_link": "https://asia.nikkei.com/business/retail/south-korea-s-coupang-rushes-to-gain-on-taiwan-s-e-commerce-leaders",
-      "link": "https://asia.nikkei.com/business/retail/south-korea-s-coupang-rushes-to-gain-on-taiwan-s-e-commerce-leaders",
-      "title": "South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders",
-      "summary": "Coupang 관련 기사다. 기사 제목은 'South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders'이다. TOKYO -- South Korean e-commerce giant Coupang is rapidly expanding its presence in Taiwan's online shopping market. As consumers increasingly buy food. Paid memberships more than double as everyday shopping shifts further online. Retail South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders Paid memberships more than double as everyday shopping shifts further online Coupang's website in Taiwan advertises a Nov 11 Singles' Day shopping fair, offering products for 1 New Taiwan dollar (3 cents) (Photo by Ryosuke Eguchi) Nikkei staff writers December 6, 2026 08:14 JST TOKYO -- South Korean e-commerce giant Coupang is rapidly expanding its presence in Taiwan's online shopping market. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
-      "original_title": "South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders",
-      "original_summary": "",
-      "company_summary": "Coupang 관련 기사다. 기사 제목은 'South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders'이다. TOKYO -- South Korean e-commerce giant Coupang is rapidly expanding its presence in Taiwan's online shopping market. As consumers increasingly buy food. Paid memberships more than double as everyday shopping shifts further online. Retail South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders Paid memberships more than double as everyday shopping shifts further online Coupang's website in Taiwan advertises a Nov 11 Singles' Day shopping fair, offering products for 1 New Taiwan dollar (3 cents) (Photo by Ryosuke Eguchi) Nikkei staff writers December 6, 2026 08:14 JST TOKYO -- South Korean e-commerce giant Coupang is rapidly expanding its presence in Taiwan's online shopping market. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
-      "published_at": "2026-12-05T23:14:34+00:00",
-      "source_id": "nikkei_asia",
-      "source_name": "Nikkei Asia",
-      "country_code": "JP",
-      "country_name_ko": "일본",
+      "article_key": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
+      "canonical_link": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
+      "link": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
+      "title": "Chipmakers seek to reduce dependence on Nvidia",
+      "summary": "SK hynix 관련 기사다. 기사 제목은 'Chipmakers seek to reduce dependence on Nvidia'이다. SK Hynix and TSMC rely on Jensen Huang’s company for nearly a fifth of their revenues. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다. 가능한 경우 본문에서 회사 언급 전후 문맥을 함께 반영했다.",
+      "original_title": "Chipmakers seek to reduce dependence on Nvidia",
+      "original_summary": "SK Hynix and TSMC rely on Jensen Huang’s company for nearly a fifth of their revenues",
+      "company_summary": "SK hynix 관련 기사다. 기사 제목은 'Chipmakers seek to reduce dependence on Nvidia'이다. SK Hynix and TSMC rely on Jensen Huang’s company for nearly a fifth of their revenues. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다. 가능한 경우 본문에서 회사 언급 전후 문맥을 함께 반영했다.",
+      "published_at": "2026-12-06T05:00:06+00:00",
+      "source_id": "ft_companies",
+      "source_name": "Financial Times Companies",
+      "country_code": "GB",
+      "country_name_ko": "영국",
       "source_language": "en",
       "matched_companies": [
-        "Coupang"
+        "SK hynix"
       ],
       "matched_aliases": [
-        "Coupang"
+        "SK hynix"
       ],
       "is_new": true
     }
   ],
   "matched_articles": [
     {
+      "article_key": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
+      "canonical_link": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
+      "link": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
+      "title": "Chipmakers seek to reduce dependence on Nvidia",
+      "summary": "SK hynix 관련 기사다. 기사 제목은 'Chipmakers seek to reduce dependence on Nvidia'이다. SK Hynix and TSMC rely on Jensen Huang’s company for nearly a fifth of their revenues. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다. 가능한 경우 본문에서 회사 언급 전후 문맥을 함께 반영했다.",
+      "original_title": "Chipmakers seek to reduce dependence on Nvidia",
+      "original_summary": "SK Hynix and TSMC rely on Jensen Huang’s company for nearly a fifth of their revenues",
+      "company_summary": "SK hynix 관련 기사다. 기사 제목은 'Chipmakers seek to reduce dependence on Nvidia'이다. SK Hynix and TSMC rely on Jensen Huang’s company for nearly a fifth of their revenues. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다. 가능한 경우 본문에서 회사 언급 전후 문맥을 함께 반영했다.",
+      "published_at": "2026-12-06T05:00:06+00:00",
+      "source_id": "ft_companies",
+      "source_name": "Financial Times Companies",
+      "country_code": "GB",
+      "country_name_ko": "영국",
+      "source_language": "en",
+      "matched_companies": [
+        "SK hynix"
+      ],
+      "matched_aliases": [
+        "SK hynix"
+      ],
+      "is_new": true
+    },
+    {
       "article_key": "https://asia.nikkei.com/business/retail/south-korea-s-coupang-rushes-to-gain-on-taiwan-s-e-commerce-leaders",
       "canonical_link": "https://asia.nikkei.com/business/retail/south-korea-s-coupang-rushes-to-gain-on-taiwan-s-e-commerce-leaders",
       "link": "https://asia.nikkei.com/business/retail/south-korea-s-coupang-rushes-to-gain-on-taiwan-s-e-commerce-leaders",
@@ -54,7 +77,7 @@
       "matched_aliases": [
         "Coupang"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "article_key": "https://e.vnexpress.net/photo/companies/hundreds-of-cars-and-motorbikes-await-test-drivers-at-vietnams-largest-auto-show-5152709.html",
@@ -95,7 +118,7 @@
       "source_name": "The New York Times Technology",
       "country_code": "US",
       "success": true,
-      "item_count": 37,
+      "item_count": 38,
       "matched_count": 0,
       "error": ""
     },
@@ -311,7 +334,7 @@
       "source_name": "tagesschau Wirtschaft",
       "country_code": "DE",
       "success": true,
-      "item_count": 39,
+      "item_count": 41,
       "matched_count": 0,
       "error": ""
     },
@@ -347,7 +370,7 @@
       "source_name": "BBC World",
       "country_code": "GB",
       "success": true,
-      "item_count": 23,
+      "item_count": 33,
       "matched_count": 0,
       "error": ""
     },
@@ -366,7 +389,7 @@
       "country_code": "GB",
       "success": true,
       "item_count": 25,
-      "matched_count": 0,
+      "matched_count": 1,
       "error": ""
     },
     {
@@ -375,7 +398,7 @@
       "country_code": "GB",
       "success": true,
       "item_count": 25,
-      "matched_count": 0,
+      "matched_count": 1,
       "error": ""
     },
     {
@@ -608,7 +631,7 @@
       "source_name": "CNA Business",
       "country_code": "SG",
       "success": true,
-      "item_count": 20,
+      "item_count": 12,
       "matched_count": 0,
       "error": ""
     },
@@ -617,7 +640,7 @@
       "source_name": "CNA Asia",
       "country_code": "SG",
       "success": true,
-      "item_count": 18,
+      "item_count": 10,
       "matched_count": 0,
       "error": ""
     },
@@ -635,7 +658,7 @@
       "source_name": "The Straits Times Business",
       "country_code": "SG",
       "success": true,
-      "item_count": 18,
+      "item_count": 10,
       "matched_count": 0,
       "error": ""
     },
@@ -680,7 +703,7 @@
       "source_name": "Taipei Times",
       "country_code": "TW",
       "success": true,
-      "item_count": 45,
+      "item_count": 49,
       "matched_count": 0,
       "error": ""
     },
