@@ -1,23 +1,23 @@
 # 해외 언론 한국 기업 모니터링
 
-- 실행 시각: 2026-12-06 03:07:53 KST
+- 실행 시각: 2026-12-06 12:59:59 KST
 - 활성 소스: 73개
 - 정상 수집: 67개
 - 실패 소스: 6개
-- 매칭 기사: 5건
+- 매칭 기사: 2건
 - 신규 기사: 1건
 
 ## 신규 기사
 
-### Hundreds of cars and motorbikes await test drivers at Vietnam's largest auto show
+### South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders
 
-- 회사: Hyundai Motor
-- 국가/매체: 베트남 / VnExpress Business
-- 발행 시각: 2026-12-05 15:47 KST
-- 링크: https://e.vnexpress.net/photo/companies/hundreds-of-cars-and-motorbikes-await-test-drivers-at-vietnams-largest-auto-show-5152709.html
-- 매칭 별칭: Hyundai
-- 원문 제목: Hundreds of cars and motorbikes await test drivers at Vietnam's largest auto show
-- 요약: Hyundai Motor 관련 기사다. 기사 제목은 'Hundreds of cars and motorbikes await test drivers at Vietnam's largest auto show'이다. Hundreds of cars and motorbikes from Toyota, VinFast, Hyundai, iCaur, BYD and other brands are lined up for test drives at Vietnam Mobility Show 2026, which opened in Hanoi on Saturday. Make VnExpress a preferred source to prioritise our updates in your Google search results Hundreds of cars and motorbikes from Toyota, VinFast, Hyundai, iCaur, BYD and other brands are lined up for test drives at Vietnam Mobility Show 2026, which opened in Hanoi on Saturday Automakers brought hundreds of cars and motorbikes for test drives to Vietnam Mobility Show (VnMS) 2026, Vietnam's largest auto show, organized by VnExpress, on the morning of Dec Besides the S05, TMT, which distributes Wuling vehicles, also brought the Wuling Darion, a mid-size all-electric MPV, and a new electric commercial van The new-generation Palisade hybrid, Hyundai's flagship SUV, is also on show and available for test drives iCaur, a sub-brand of China's Chery Group distributed by Geleximco, brought its two newest SUVs, the V23 and V27, to the show. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.
+- 회사: Coupang
+- 국가/매체: 일본 / Nikkei Asia
+- 발행 시각: 2026-12-06 08:14 KST
+- 링크: https://asia.nikkei.com/business/retail/south-korea-s-coupang-rushes-to-gain-on-taiwan-s-e-commerce-leaders
+- 매칭 별칭: Coupang
+- 원문 제목: South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders
+- 요약: Coupang 관련 기사다. 기사 제목은 'South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders'이다. TOKYO -- South Korean e-commerce giant Coupang is rapidly expanding its presence in Taiwan's online shopping market. As consumers increasingly buy food. Paid memberships more than double as everyday shopping shifts further online. Retail South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders Paid memberships more than double as everyday shopping shifts further online Coupang's website in Taiwan advertises a Nov 11 Singles' Day shopping fair, offering products for 1 New Taiwan dollar (3 cents) (Photo by Ryosuke Eguchi) Nikkei staff writers December 6, 2026 08:14 JST TOKYO -- South Korean e-commerce giant Coupang is rapidly expanding its presence in Taiwan's online shopping market. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.
 
 ## 실패한 소스
 

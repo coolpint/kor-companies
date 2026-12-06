@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-05T18:07:53.373854+00:00",
+  "last_run_at": "2026-12-06T03:59:59.311766+00:00",
   "seen_articles": {
     "https://www.straitstimes.com/business/samsung-sk-hynix-upgrading-china-plants-to-make-more-advanced-chips-sources": {
       "title": "Samsung, SK Hynix upgrading China plants to make more advanced chips: Sources",
@@ -1119,7 +1119,18 @@
         "Hyundai Motor"
       ],
       "first_seen_at": "2026-12-05T18:07:53.373854+00:00",
-      "last_seen_at": "2026-12-05T18:07:53.373854+00:00"
+      "last_seen_at": "2026-12-06T03:59:59.311766+00:00"
+    },
+    "https://asia.nikkei.com/business/retail/south-korea-s-coupang-rushes-to-gain-on-taiwan-s-e-commerce-leaders": {
+      "title": "South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders",
+      "link": "https://asia.nikkei.com/business/retail/south-korea-s-coupang-rushes-to-gain-on-taiwan-s-e-commerce-leaders",
+      "source_name": "Nikkei Asia",
+      "country_code": "JP",
+      "companies": [
+        "Coupang"
+      ],
+      "first_seen_at": "2026-12-06T03:59:59.311766+00:00",
+      "last_seen_at": "2026-12-06T03:59:59.311766+00:00"
     }
   }
 }
