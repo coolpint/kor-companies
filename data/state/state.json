@@ -1,18 +1,7 @@
 {
   "version": 1,
-  "last_run_at": "2026-12-06T17:58:05.359287+00:00",
+  "last_run_at": "2026-12-07T04:19:15.836262+00:00",
   "seen_articles": {
-    "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/indias-copper-demand-rises-12-to-2100-kt-in-fy26/articleshow/135114656.cms": {
-      "title": "India's copper demand rises 12% to 2,100 KT in FY26",
-      "link": "https://economictimes.indiatimes.com/industry/indl-goods/svs/metals-mining/indias-copper-demand-rises-12-to-2100-kt-in-fy26/articleshow/135114656.cms",
-      "source_name": "The Economic Times Industry",
-      "country_code": "IN",
-      "companies": [
-        "KT Corp"
-      ],
-      "first_seen_at": "2026-10-22T14:25:29.592058+00:00",
-      "last_seen_at": "2026-10-23T01:20:24.888605+00:00"
-    },
     "https://asia.nikkei.com/business/tech/semiconductors/sk-hynix-abandons-plan-for-us-unit-s-ipo-citing-market-volatility": {
       "title": "SK Hynix abandons plan for US unit's IPO, citing market volatility",
       "link": "https://asia.nikkei.com/business/tech/semiconductors/sk-hynix-abandons-plan-for-us-unit-s-ipo-citing-market-volatility",
@@ -24,18 +13,6 @@
       "first_seen_at": "2026-10-23T01:20:24.888605+00:00",
       "last_seen_at": "2026-10-26T01:17:08.173425+00:00"
     },
-    "https://www.channelnewsasia.com/business/hd-hyundai-build-us-shipyard-kiewit-create-3000-jobs-6484821": {
-      "title": "HD Hyundai to build US shipyard with Kiewit, create 3,000 jobs",
-      "link": "https://www.channelnewsasia.com/business/hd-hyundai-build-us-shipyard-kiewit-create-3000-jobs-6484821",
-      "source_name": "CNA Business",
-      "country_code": "SG",
-      "companies": [
-        "Hyundai Motor",
-        "HD Hyundai"
-      ],
-      "first_seen_at": "2026-10-23T01:20:24.888605+00:00",
-      "last_seen_at": "2026-10-23T01:20:24.888605+00:00"
-    },
     "https://www.cnbc.com/2026/10/23/sk-hynix-solidigm-ipo-.html": {
       "title": "SK Hynix shares jump over 4% after early losses as chipmaker scraps Solidigm IPO plans",
       "link": "https://www.cnbc.com/2026/10/23/sk-hynix-solidigm-ipo-.html",
@@ -46,17 +23,6 @@
       ],
       "first_seen_at": "2026-10-23T01:20:24.888605+00:00",
       "last_seen_at": "2026-10-24T13:23:19.303353+00:00"
-    },
-    "https://www.channelnewsasia.com/business/sk-hynix-says-solidigm-suspends-review-us-ipo-citing-market-volatility-6484446": {
-      "title": "SK Hynix says Solidigm suspends review of US IPO, citing market volatility",
-      "link": "https://www.channelnewsasia.com/business/sk-hynix-says-solidigm-suspends-review-us-ipo-citing-market-volatility-6484446",
-      "source_name": "CNA Business",
-      "country_code": "SG",
-      "companies": [
-        "SK hynix"
-      ],
-      "first_seen_at": "2026-10-23T01:20:24.888605+00:00",
-      "last_seen_at": "2026-10-23T01:20:24.888605+00:00"
     },
     "https://economictimes.indiatimes.com/industry/auto/cars-uvs/hyundai-bayon-to-launch-in-india-on-october-26-check-price-features-and-booking-price/articleshow/135140547.cms": {
       "title": "Hyundai Bayon to launch in India on October 26; check specifications, features and booking price",
@@ -1119,7 +1085,7 @@
         "Coupang"
       ],
       "first_seen_at": "2026-12-06T03:59:59.311766+00:00",
-      "last_seen_at": "2026-12-06T17:58:05.359287+00:00"
+      "last_seen_at": "2026-12-07T04:19:15.836262+00:00"
     },
     "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1": {
       "title": "Chipmakers seek to reduce dependence on Nvidia",
@@ -1130,7 +1096,29 @@
         "SK hynix"
       ],
       "first_seen_at": "2026-12-06T17:58:05.359287+00:00",
-      "last_seen_at": "2026-12-06T17:58:05.359287+00:00"
+      "last_seen_at": "2026-12-07T04:19:15.836262+00:00"
+    },
+    "https://www.straitstimes.com/business/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack": {
+      "title": "Battery maker LG Energy Solution suspends plants globally over cyberattack",
+      "link": "https://www.straitstimes.com/business/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack",
+      "source_name": "The Straits Times",
+      "country_code": "SG",
+      "companies": [
+        "LG Energy Solution"
+      ],
+      "first_seen_at": "2026-12-07T04:19:15.836262+00:00",
+      "last_seen_at": "2026-12-07T04:19:15.836262+00:00"
+    },
+    "https://www.channelnewsasia.com/business/battery-maker-lg-energy-solution-suspends-global-production-after-cyberattack-6608521": {
+      "title": "Battery maker LG Energy Solution suspends global production after cyberattack",
+      "link": "https://www.channelnewsasia.com/business/battery-maker-lg-energy-solution-suspends-global-production-after-cyberattack-6608521",
+      "source_name": "CNA Business",
+      "country_code": "SG",
+      "companies": [
+        "LG Energy Solution"
+      ],
+      "first_seen_at": "2026-12-07T04:19:15.836262+00:00",
+      "last_seen_at": "2026-12-07T04:19:15.836262+00:00"
     }
   }
 }

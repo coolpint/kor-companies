@@ -1,39 +1,108 @@
 {
-  "run_at": "2026-12-06T17:58:05.359287+00:00",
+  "run_at": "2026-12-07T04:19:15.836262+00:00",
   "summary": {
     "source_count": 73,
-    "success_count": 67,
-    "failed_count": 6,
-    "matched_count": 3,
-    "new_count": 1
+    "success_count": 65,
+    "failed_count": 8,
+    "matched_count": 4,
+    "new_count": 2
   },
   "new_articles": [
     {
-      "article_key": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
-      "canonical_link": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
-      "link": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
-      "title": "Chipmakers seek to reduce dependence on Nvidia",
-      "summary": "SK hynix 관련 기사다. 기사 제목은 'Chipmakers seek to reduce dependence on Nvidia'이다. SK Hynix and TSMC rely on Jensen Huang’s company for nearly a fifth of their revenues. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다. 가능한 경우 본문에서 회사 언급 전후 문맥을 함께 반영했다.",
-      "original_title": "Chipmakers seek to reduce dependence on Nvidia",
-      "original_summary": "SK Hynix and TSMC rely on Jensen Huang’s company for nearly a fifth of their revenues",
-      "company_summary": "SK hynix 관련 기사다. 기사 제목은 'Chipmakers seek to reduce dependence on Nvidia'이다. SK Hynix and TSMC rely on Jensen Huang’s company for nearly a fifth of their revenues. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다. 가능한 경우 본문에서 회사 언급 전후 문맥을 함께 반영했다.",
-      "published_at": "2026-12-06T05:00:06+00:00",
-      "source_id": "ft_companies",
-      "source_name": "Financial Times Companies",
-      "country_code": "GB",
-      "country_name_ko": "영국",
+      "article_key": "https://www.straitstimes.com/business/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack",
+      "canonical_link": "https://www.straitstimes.com/business/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack",
+      "link": "https://www.straitstimes.com/business/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack",
+      "title": "Battery maker LG Energy Solution suspends plants globally over cyberattack",
+      "summary": "LG Energy Solution 관련 기사다. 기사 제목은 'Battery maker LG Energy Solution suspends plants globally over cyberattack'이다. The company said it has set up an emergency response system and is focused on restoring normal ops. PHOTO: LG ENERGY SOLUTION Published Dec 07, 2026, 09:53 AM Updated Dec 07, 2026, 11:07 AM SEOUL – South Korean battery maker LG Energy Solution has suspended the operations of all of its plants at home and abroad following a cyberattack, the company said on Dec 7, sending its shares sharply lower as it raced to restore operations LG Energy Solution said in a separate statement that it had set up a round-the-clock emergency response system and was focusing its resources on restoring normal operations as quickly as possible The LG Energy Solution incident underscores how cyberattacks can also disrupt manufacturing operations, rather than just compromise corporate systems and customer data “The company needs to upgrade and strengthen its cybersecurity systems to prevent a cyberattack affecting one part of its operations from forcing a companywide production shutdown, as we have seen this time,” Cho said Shares of LG Energy Solution fell as much as 5. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "original_title": "Battery maker LG Energy Solution suspends plants globally over cyberattack",
+      "original_summary": "The company said it has set up an emergency response system and is focused on restoring normal ops.",
+      "company_summary": "LG Energy Solution 관련 기사다. 기사 제목은 'Battery maker LG Energy Solution suspends plants globally over cyberattack'이다. The company said it has set up an emergency response system and is focused on restoring normal ops. PHOTO: LG ENERGY SOLUTION Published Dec 07, 2026, 09:53 AM Updated Dec 07, 2026, 11:07 AM SEOUL – South Korean battery maker LG Energy Solution has suspended the operations of all of its plants at home and abroad following a cyberattack, the company said on Dec 7, sending its shares sharply lower as it raced to restore operations LG Energy Solution said in a separate statement that it had set up a round-the-clock emergency response system and was focusing its resources on restoring normal operations as quickly as possible The LG Energy Solution incident underscores how cyberattacks can also disrupt manufacturing operations, rather than just compromise corporate systems and customer data “The company needs to upgrade and strengthen its cybersecurity systems to prevent a cyberattack affecting one part of its operations from forcing a companywide production shutdown, as we have seen this time,” Cho said Shares of LG Energy Solution fell as much as 5. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "published_at": "2026-12-07T01:53:55+00:00",
+      "source_id": "straits_times_business",
+      "source_name": "The Straits Times",
+      "country_code": "SG",
+      "country_name_ko": "싱가포르",
       "source_language": "en",
       "matched_companies": [
-        "SK hynix"
+        "LG Energy Solution"
       ],
       "matched_aliases": [
-        "SK hynix"
+        "LG Energy Solution"
+      ],
+      "is_new": true
+    },
+    {
+      "article_key": "https://www.channelnewsasia.com/business/battery-maker-lg-energy-solution-suspends-global-production-after-cyberattack-6608521",
+      "canonical_link": "https://www.channelnewsasia.com/business/battery-maker-lg-energy-solution-suspends-global-production-after-cyberattack-6608521",
+      "link": "https://www.channelnewsasia.com/business/battery-maker-lg-energy-solution-suspends-global-production-after-cyberattack-6608521",
+      "title": "Battery maker LG Energy Solution suspends global production after cyberattack",
+      "summary": "LG Energy Solution 관련 기사다. 기사 제목은 'Battery maker LG Energy Solution suspends global production after cyberattack'이다. Channel NewsAsia is an English-language news organization based in Singapore. SEOUL, Dec 7 : South Korean battery maker LG Energy Solution has suspended all of its plants at home and abroad following a cyberattack, the company said on Monday, sending its shares sharply lower as it raced to restore operations. The company, which supplies Tesla, General Motors and Hyundai Motor, said. Click here to return to FAST Tap here to return to FAST FAST SEOUL, Dec 7 : South Korean battery maker LG Energy Solution has suspended all of its plants at home and abroad following a cyberattack, the company said on Monday, sending its shares sharply lower as it raced to restore operations LG Energy Solution said in a separate statement it had set up a round-the-clock emergency response system and was focusing its resources on restoring normal operations as quickly as possible The LG Energy Solution incident underscores how cyberattacks can also disrupt manufacturing operations, rather than just compromise corporate systems and customer data \"The company needs to upgrade and strengthen its cybersecurity systems to prevent a cyberattack affecting one part of its operations from forcing a company-wide production shutdown, as we have seen this time,\" Cho said Shares of LG Energy Solution fell as much as 5. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "original_title": "Battery maker LG Energy Solution suspends global production after cyberattack",
+      "original_summary": "",
+      "company_summary": "LG Energy Solution 관련 기사다. 기사 제목은 'Battery maker LG Energy Solution suspends global production after cyberattack'이다. Channel NewsAsia is an English-language news organization based in Singapore. SEOUL, Dec 7 : South Korean battery maker LG Energy Solution has suspended all of its plants at home and abroad following a cyberattack, the company said on Monday, sending its shares sharply lower as it raced to restore operations. The company, which supplies Tesla, General Motors and Hyundai Motor, said. Click here to return to FAST Tap here to return to FAST FAST SEOUL, Dec 7 : South Korean battery maker LG Energy Solution has suspended all of its plants at home and abroad following a cyberattack, the company said on Monday, sending its shares sharply lower as it raced to restore operations LG Energy Solution said in a separate statement it had set up a round-the-clock emergency response system and was focusing its resources on restoring normal operations as quickly as possible The LG Energy Solution incident underscores how cyberattacks can also disrupt manufacturing operations, rather than just compromise corporate systems and customer data \"The company needs to upgrade and strengthen its cybersecurity systems to prevent a cyberattack affecting one part of its operations from forcing a company-wide production shutdown, as we have seen this time,\" Cho said Shares of LG Energy Solution fell as much as 5. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "published_at": "2026-12-07T01:15:32+00:00",
+      "source_id": "cna_business",
+      "source_name": "CNA Business",
+      "country_code": "SG",
+      "country_name_ko": "싱가포르",
+      "source_language": "en",
+      "matched_companies": [
+        "LG Energy Solution"
+      ],
+      "matched_aliases": [
+        "LG Energy Solution"
       ],
       "is_new": true
     }
   ],
   "matched_articles": [
     {
+      "article_key": "https://www.straitstimes.com/business/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack",
+      "canonical_link": "https://www.straitstimes.com/business/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack",
+      "link": "https://www.straitstimes.com/business/battery-maker-lg-energy-solution-suspends-plants-globally-over-cyberattack",
+      "title": "Battery maker LG Energy Solution suspends plants globally over cyberattack",
+      "summary": "LG Energy Solution 관련 기사다. 기사 제목은 'Battery maker LG Energy Solution suspends plants globally over cyberattack'이다. The company said it has set up an emergency response system and is focused on restoring normal ops. PHOTO: LG ENERGY SOLUTION Published Dec 07, 2026, 09:53 AM Updated Dec 07, 2026, 11:07 AM SEOUL – South Korean battery maker LG Energy Solution has suspended the operations of all of its plants at home and abroad following a cyberattack, the company said on Dec 7, sending its shares sharply lower as it raced to restore operations LG Energy Solution said in a separate statement that it had set up a round-the-clock emergency response system and was focusing its resources on restoring normal operations as quickly as possible The LG Energy Solution incident underscores how cyberattacks can also disrupt manufacturing operations, rather than just compromise corporate systems and customer data “The company needs to upgrade and strengthen its cybersecurity systems to prevent a cyberattack affecting one part of its operations from forcing a companywide production shutdown, as we have seen this time,” Cho said Shares of LG Energy Solution fell as much as 5. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "original_title": "Battery maker LG Energy Solution suspends plants globally over cyberattack",
+      "original_summary": "The company said it has set up an emergency response system and is focused on restoring normal ops.",
+      "company_summary": "LG Energy Solution 관련 기사다. 기사 제목은 'Battery maker LG Energy Solution suspends plants globally over cyberattack'이다. The company said it has set up an emergency response system and is focused on restoring normal ops. PHOTO: LG ENERGY SOLUTION Published Dec 07, 2026, 09:53 AM Updated Dec 07, 2026, 11:07 AM SEOUL – South Korean battery maker LG Energy Solution has suspended the operations of all of its plants at home and abroad following a cyberattack, the company said on Dec 7, sending its shares sharply lower as it raced to restore operations LG Energy Solution said in a separate statement that it had set up a round-the-clock emergency response system and was focusing its resources on restoring normal operations as quickly as possible The LG Energy Solution incident underscores how cyberattacks can also disrupt manufacturing operations, rather than just compromise corporate systems and customer data “The company needs to upgrade and strengthen its cybersecurity systems to prevent a cyberattack affecting one part of its operations from forcing a companywide production shutdown, as we have seen this time,” Cho said Shares of LG Energy Solution fell as much as 5. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "published_at": "2026-12-07T01:53:55+00:00",
+      "source_id": "straits_times_business",
+      "source_name": "The Straits Times",
+      "country_code": "SG",
+      "country_name_ko": "싱가포르",
+      "source_language": "en",
+      "matched_companies": [
+        "LG Energy Solution"
+      ],
+      "matched_aliases": [
+        "LG Energy Solution"
+      ],
+      "is_new": true
+    },
+    {
+      "article_key": "https://www.channelnewsasia.com/business/battery-maker-lg-energy-solution-suspends-global-production-after-cyberattack-6608521",
+      "canonical_link": "https://www.channelnewsasia.com/business/battery-maker-lg-energy-solution-suspends-global-production-after-cyberattack-6608521",
+      "link": "https://www.channelnewsasia.com/business/battery-maker-lg-energy-solution-suspends-global-production-after-cyberattack-6608521",
+      "title": "Battery maker LG Energy Solution suspends global production after cyberattack",
+      "summary": "LG Energy Solution 관련 기사다. 기사 제목은 'Battery maker LG Energy Solution suspends global production after cyberattack'이다. Channel NewsAsia is an English-language news organization based in Singapore. SEOUL, Dec 7 : South Korean battery maker LG Energy Solution has suspended all of its plants at home and abroad following a cyberattack, the company said on Monday, sending its shares sharply lower as it raced to restore operations. The company, which supplies Tesla, General Motors and Hyundai Motor, said. Click here to return to FAST Tap here to return to FAST FAST SEOUL, Dec 7 : South Korean battery maker LG Energy Solution has suspended all of its plants at home and abroad following a cyberattack, the company said on Monday, sending its shares sharply lower as it raced to restore operations LG Energy Solution said in a separate statement it had set up a round-the-clock emergency response system and was focusing its resources on restoring normal operations as quickly as possible The LG Energy Solution incident underscores how cyberattacks can also disrupt manufacturing operations, rather than just compromise corporate systems and customer data \"The company needs to upgrade and strengthen its cybersecurity systems to prevent a cyberattack affecting one part of its operations from forcing a company-wide production shutdown, as we have seen this time,\" Cho said Shares of LG Energy Solution fell as much as 5. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "original_title": "Battery maker LG Energy Solution suspends global production after cyberattack",
+      "original_summary": "",
+      "company_summary": "LG Energy Solution 관련 기사다. 기사 제목은 'Battery maker LG Energy Solution suspends global production after cyberattack'이다. Channel NewsAsia is an English-language news organization based in Singapore. SEOUL, Dec 7 : South Korean battery maker LG Energy Solution has suspended all of its plants at home and abroad following a cyberattack, the company said on Monday, sending its shares sharply lower as it raced to restore operations. The company, which supplies Tesla, General Motors and Hyundai Motor, said. Click here to return to FAST Tap here to return to FAST FAST SEOUL, Dec 7 : South Korean battery maker LG Energy Solution has suspended all of its plants at home and abroad following a cyberattack, the company said on Monday, sending its shares sharply lower as it raced to restore operations LG Energy Solution said in a separate statement it had set up a round-the-clock emergency response system and was focusing its resources on restoring normal operations as quickly as possible The LG Energy Solution incident underscores how cyberattacks can also disrupt manufacturing operations, rather than just compromise corporate systems and customer data \"The company needs to upgrade and strengthen its cybersecurity systems to prevent a cyberattack affecting one part of its operations from forcing a company-wide production shutdown, as we have seen this time,\" Cho said Shares of LG Energy Solution fell as much as 5. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
+      "published_at": "2026-12-07T01:15:32+00:00",
+      "source_id": "cna_business",
+      "source_name": "CNA Business",
+      "country_code": "SG",
+      "country_name_ko": "싱가포르",
+      "source_language": "en",
+      "matched_companies": [
+        "LG Energy Solution"
+      ],
+      "matched_aliases": [
+        "LG Energy Solution"
+      ],
+      "is_new": true
+    },
+    {
       "article_key": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
       "canonical_link": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
       "link": "https://www.ft.com/content/557f53e8-f2d7-4595-9525-d7c12f1b2d63?syn-25a6b1a6=1",
@@ -54,7 +123,7 @@
       "matched_aliases": [
         "SK hynix"
       ],
-      "is_new": true
+      "is_new": false
     },
     {
       "article_key": "https://asia.nikkei.com/business/retail/south-korea-s-coupang-rushes-to-gain-on-taiwan-s-e-commerce-leaders",
@@ -76,29 +145,6 @@
       ],
       "matched_aliases": [
         "Coupang"
-      ],
-      "is_new": false
-    },
-    {
-      "article_key": "https://e.vnexpress.net/photo/companies/hundreds-of-cars-and-motorbikes-await-test-drivers-at-vietnams-largest-auto-show-5152709.html",
-      "canonical_link": "https://e.vnexpress.net/photo/companies/hundreds-of-cars-and-motorbikes-await-test-drivers-at-vietnams-largest-auto-show-5152709.html",
-      "link": "https://e.vnexpress.net/photo/companies/hundreds-of-cars-and-motorbikes-await-test-drivers-at-vietnams-largest-auto-show-5152709.html",
-      "title": "Hundreds of cars and motorbikes await test drivers at Vietnam's largest auto show",
-      "summary": "Hyundai Motor 관련 기사다. 기사 제목은 'Hundreds of cars and motorbikes await test drivers at Vietnam's largest auto show'이다. Hundreds of cars and motorbikes from Toyota, VinFast, Hyundai, iCaur, BYD and other brands are lined up for test drives at Vietnam Mobility Show 2026, which opened in Hanoi on Saturday. Make VnExpress a preferred source to prioritise our updates in your Google search results Hundreds of cars and motorbikes from Toyota, VinFast, Hyundai, iCaur, BYD and other brands are lined up for test drives at Vietnam Mobility Show 2026, which opened in Hanoi on Saturday Automakers brought hundreds of cars and motorbikes for test drives to Vietnam Mobility Show (VnMS) 2026, Vietnam's largest auto show, organized by VnExpress, on the morning of Dec Besides the S05, TMT, which distributes Wuling vehicles, also brought the Wuling Darion, a mid-size all-electric MPV, and a new electric commercial van The new-generation Palisade hybrid, Hyundai's flagship SUV, is also on show and available for test drives iCaur, a sub-brand of China's Chery Group distributed by Geleximco, brought its two newest SUVs, the V23 and V27, to the show. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
-      "original_title": "Hundreds of cars and motorbikes await test drivers at Vietnam's largest auto show",
-      "original_summary": "Hundreds of cars and motorbikes from Toyota, VinFast, Hyundai, iCaur, BYD and other brands are lined up for test drives at Vietnam Mobility Show 2026, which opened in Hanoi on Saturday.",
-      "company_summary": "Hyundai Motor 관련 기사다. 기사 제목은 'Hundreds of cars and motorbikes await test drivers at Vietnam's largest auto show'이다. Hundreds of cars and motorbikes from Toyota, VinFast, Hyundai, iCaur, BYD and other brands are lined up for test drives at Vietnam Mobility Show 2026, which opened in Hanoi on Saturday. Make VnExpress a preferred source to prioritise our updates in your Google search results Hundreds of cars and motorbikes from Toyota, VinFast, Hyundai, iCaur, BYD and other brands are lined up for test drives at Vietnam Mobility Show 2026, which opened in Hanoi on Saturday Automakers brought hundreds of cars and motorbikes for test drives to Vietnam Mobility Show (VnMS) 2026, Vietnam's largest auto show, organized by VnExpress, on the morning of Dec Besides the S05, TMT, which distributes Wuling vehicles, also brought the Wuling Darion, a mid-size all-electric MPV, and a new electric commercial van The new-generation Palisade hybrid, Hyundai's flagship SUV, is also on show and available for test drives iCaur, a sub-brand of China's Chery Group distributed by Geleximco, brought its two newest SUVs, the V23 and V27, to the show. 이 기사는 해당 기업과 연결된 해외 보도를 바탕으로 정리했다.",
-      "published_at": "2026-12-05T06:47:38+00:00",
-      "source_id": "vnexpress_business",
-      "source_name": "VnExpress Business",
-      "country_code": "VN",
-      "country_name_ko": "베트남",
-      "source_language": "en",
-      "matched_companies": [
-        "Hyundai Motor"
-      ],
-      "matched_aliases": [
-        "Hyundai"
       ],
       "is_new": false
     }
@@ -263,7 +309,7 @@
       "country_code": "VN",
       "success": true,
       "item_count": 60,
-      "matched_count": 1,
+      "matched_count": 0,
       "error": ""
     },
     {
@@ -361,7 +407,7 @@
       "source_name": "BBC Business",
       "country_code": "GB",
       "success": true,
-      "item_count": 54,
+      "item_count": 55,
       "matched_count": 0,
       "error": ""
     },
@@ -370,7 +416,7 @@
       "source_name": "BBC World",
       "country_code": "GB",
       "success": true,
-      "item_count": 33,
+      "item_count": 36,
       "matched_count": 0,
       "error": ""
     },
@@ -398,7 +444,7 @@
       "country_code": "GB",
       "success": true,
       "item_count": 25,
-      "matched_count": 1,
+      "matched_count": 0,
       "error": ""
     },
     {
@@ -631,8 +677,8 @@
       "source_name": "CNA Business",
       "country_code": "SG",
       "success": true,
-      "item_count": 12,
-      "matched_count": 0,
+      "item_count": 14,
+      "matched_count": 1,
       "error": ""
     },
     {
@@ -640,7 +686,7 @@
       "source_name": "CNA Asia",
       "country_code": "SG",
       "success": true,
-      "item_count": 10,
+      "item_count": 12,
       "matched_count": 0,
       "error": ""
     },
@@ -658,8 +704,8 @@
       "source_name": "The Straits Times Business",
       "country_code": "SG",
       "success": true,
-      "item_count": 10,
-      "matched_count": 0,
+      "item_count": 21,
+      "matched_count": 1,
       "error": ""
     },
     {
@@ -729,19 +775,19 @@
       "source_id": "bangkok_post_business",
       "source_name": "Bangkok Post Business",
       "country_code": "TH",
-      "success": true,
-      "item_count": 10,
+      "success": false,
+      "item_count": 0,
       "matched_count": 0,
-      "error": ""
+      "error": "HTTP 451 for https://www.bangkokpost.com/rss/data/business.xml"
     },
     {
       "source_id": "bangkok_post_world",
       "source_name": "Bangkok Post World",
       "country_code": "TH",
-      "success": true,
-      "item_count": 10,
+      "success": false,
+      "item_count": 0,
       "matched_count": 0,
-      "error": ""
+      "error": "HTTP 451 for https://www.bangkokpost.com/rss/data/world.xml"
     },
     {
       "source_id": "mexico_news_daily",
